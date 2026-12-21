@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistical Analysis — Companion Files</title>
+<meta name="description" content="Datasets and code for Statistical Analysis: Choose It, Run It, Read It, Report It by A. W. Evergarden.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0A122C; --ink:#1B2440; --muted:#5B6478; --gold:#C9883A; --peach:#FFE3BF; --line:#E4E7EE; --bg:#F7F8FB; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+  a { color: #1F4FB0; }
+  .hero { background: linear-gradient(160deg, #0A122C 0%, #1A2B5C 60%, #3B3A6B 100%); color: #fff; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  .hero .wrap { display: flex; gap: 44px; align-items: center; padding-top: 56px; padding-bottom: 56px; }
+  .hero img { width: 210px; border-radius: 4px; box-shadow: 0 18px 40px rgba(0,0,0,.45); flex: none; }
+  .eyebrow { font-weight: 600; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: #FFD9A8; }
+  h1 { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 44px; line-height: 1.05; margin: 10px 0 6px; }
+  .tag { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 600; font-size: 20px; color: var(--peach); margin: 0 0 18px; }
+  .hero p { color: #DDE3F2; margin: 0 0 22px; max-width: 520px; }
+  .btn { display: inline-block; background: #FFD9A8; color: #0A122C; font-weight: 600; padding: 12px 20px; border-radius: 8px; text-decoration: none; }
+  .btn:hover { background: #FFE8C9; }
+  .small { font-size: 13px; color: #B9C2DA; margin-left: 10px; }
+  main .wrap { padding-top: 40px; padding-bottom: 56px; }
+  h2 { font-family: 'Playfair Display', serif; font-size: 28px; margin: 36px 0 8px; color: var(--navy); }
+  h3 { font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin: 26px 0 8px; }
+  table { width: 100%; table-layout: fixed; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 15px; }
+  th { background: #F0F2F7; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  th:nth-child(1) { width: 38%; } th:nth-child(2) { width: 11%; text-align: right; }
+  td:first-child { overflow-wrap: anywhere; }
+  td.num { text-align: right; white-space: nowrap; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  pre { background: #0F1730; color: #E6ECFF; padding: 16px 18px; border-radius: 10px; overflow-x: auto; }
+  .note { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 8px; padding: 14px 18px; }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  footer .wrap { padding-top: 20px; padding-bottom: 28px; }
+  @media (max-width: 720px) {
+    .hero .wrap { flex-direction: column; align-items: flex-start; gap: 26px; }
+    .hero img { width: 160px; }
+    h1 { font-size: 34px; }
+    th:nth-child(2), td:nth-child(2) { display: none; }
+    th:nth-child(1) { width: 50%; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <img src="cover.jpg" alt="Cover of Statistical Analysis by A. W. Evergarden">
+    <div>
+      <div class="eyebrow">Companion files</div>
+      <h1>Statistical Analysis</h1>
+      <p class="tag">Choose It, Run It, Read It, Report It</p>
+      <p>Every dataset used in the book, as CSV files, plus the programs that created them. Download everything at once, or pick individual files below.</p>
+      <a class="btn" href="StatisticalAnalysis_companion_files.zip" download>Download all files (ZIP)</a><span class="small">0.4 MB · 12 datasets + code</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h2>Datasets</h2>
+    <p>Open any file directly in Excel, or load it in Python with <code>pd.read_csv("file.csv")</code>. File names match the ones printed in the book.</p>
+
+    <h3>Brightside Coffee Co.</h3>
+    <table>
+      <tr><th>File</th><th>Rows</th><th>Contents</th></tr>
+      <tr><td><a href="data/brightside_stores.csv" download>brightside_stores.csv</a></td><td class="num">24</td><td>Store location, region, format, seats, size</td></tr>
+      <tr><td><a href="data/brightside_monthly_sales.csv" download>brightside_monthly_sales.csv</a></td><td class="num">48</td><td>Chain revenue and transactions by month, 2022–2025</td></tr>
+      <tr><td><a href="data/brightside_store_revenue.csv" download>brightside_store_revenue.csv</a></td><td class="num">96</td><td>Annual revenue for each store, 2022–2025</td></tr>
+      <tr><td><a href="data/brightside_daily_austin.csv" download>brightside_daily_austin.csv</a></td><td class="num">365</td><td>Daily revenue, iced drinks, and temperature in Austin, 2025</td></tr>
+      <tr><td><a href="data/brightside_orders.csv" download>brightside_orders.csv</a></td><td class="num">1,200</td><td>Individual orders: store, channel, items, value</td></tr>
+      <tr><td><a href="data/brightside_survey_raw.csv" download>brightside_survey_raw.csv</a></td><td class="num">492</td><td>Customer survey, uncleaned (Chapter 3)</td></tr>
+      <tr><td><a href="data/brightside_austin_app_orders.csv" download>brightside_austin_app_orders.csv</a></td><td class="num">261</td><td>Weekday app orders, 7–8 a.m., in Austin</td></tr>
+      <tr><td><a href="data/brightside_ab_test.csv" download>brightside_ab_test.csv</a></td><td class="num">4,800</td><td>A/B test of an old and a new app screen: did each session end in an order?</td></tr>
+      <tr><td><a href="data/brightside_rewards_raw.csv" download>brightside_rewards_raw.csv</a></td><td class="num">1,580</td><td>Loyalty-program customer extract, uncleaned (Chapter 22)</td></tr>
+    </table>
+
+    <h3>Riverbend State University</h3>
+    <table>
+      <tr><th>File</th><th>Rows</th><th>Contents</th></tr>
+      <tr><td><a href="data/riverbend_survey.csv" download>riverbend_survey.csv</a></td><td class="num">1,200</td><td>Student survey: class year, college, work, study, sleep, screen time, GPA, wellbeing, stress</td></tr>
+      <tr><td><a href="data/riverbend_population.csv" download>riverbend_population.csv</a></td><td class="num">18,400</td><td>The same variables for every undergraduate, used to show how samples behave</td></tr>
+    </table>
+
+    <h3>Metro Housing</h3>
+    <table>
+      <tr><th>File</th><th>Rows</th><th>Contents</th></tr>
+      <tr><td><a href="data/metro_housing.csv" download>metro_housing.csv</a></td><td class="num">640</td><td>Home sales: price, size, rooms, age, lot, neighborhood, condition, schools, and more</td></tr>
+    </table>
+
+    <h2>Reproduce the data</h2>
+    <p>All data are synthetic and seeded, so these programs recreate every file exactly. With Python 3, NumPy and pandas installed, run them from the folder you unzipped:</p>
+<pre><code>python generators/brightside.py
+python generators/riverbend.py
+python generators/metro_housing.py</code></pre>
+    <p>Source: <a href="generators/brightside.py">brightside.py</a> · <a href="generators/riverbend.py">riverbend.py</a> · <a href="generators/metro_housing.py">metro_housing.py</a></p>
+
+    <h2>Software and updates</h2>
+    <p>The Python examples in the book were run with Python 3.13, pandas 3.0, NumPy 2.5, SciPy 1.18, statsmodels 0.15, and Matplotlib 3.11. Excel examples use built-in functions and the Analysis ToolPak (Chapter 3).</p>
+    <div class="note"><strong>Updates and corrections.</strong> If a library change makes any code in the book produce a warning or an error, the fix will be posted here. No corrections have been posted yet.</div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 A. W. Evergarden. All companies, people, and datasets are fictional or synthetic; any resemblance to real organizations or persons is coincidental.
+  </div>
+</footer>
+</body>
+</html>

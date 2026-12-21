@@ -1,0 +1,1201 @@
+student_id,class_year,college,age,residence,works_part_time,work_hours_wk,library_use,study_hours_wk,sleep_hours,screen_hours_day,gpa,wellbeing_score,stress_level
+RSU100009,Sophomore,Health Sciences,24,On campus,Yes,15,Weekly,19.1,8.0,4.7,3.53,55,High
+RSU100016,Sophomore,Business,19,On campus,No,0,Weekly,21.3,8.4,1.3,4.0,66,Low
+RSU100039,Sophomore,Health Sciences,21,On campus,No,0,Weekly,18.5,7.5,6.8,2.75,37,High
+RSU100057,Senior,Health Sciences,21,On campus,Yes,22,Weekly,14.6,8.3,4.4,2.99,41,Low
+RSU100087,Sophomore,Social Sciences,19,On campus,No,0,Daily,29.2,10.4,5.7,4.0,51,Low
+RSU100151,Junior,Engineering,20,On campus,Yes,22,Monthly,16.4,6.8,2.9,2.79,41,High
+RSU100157,First-year,Arts & Humanities,19,On campus,No,0,Daily,16.8,7.4,4.5,3.27,56,Moderate
+RSU100160,Senior,Engineering,22,On campus,No,0,Weekly,23.2,6.6,4.4,3.88,43,Moderate
+RSU100210,Junior,Natural Sciences,20,On campus,Yes,10,Weekly,11.4,6.9,5.9,2.75,48,Moderate
+RSU100224,First-year,Social Sciences,26,On campus,Yes,15,Daily,15.7,6.7,1.8,3.18,43,High
+RSU100288,First-year,Engineering,19,Off campus,No,0,Daily,21.2,8.2,2.3,3.7,51,Low
+RSU100289,First-year,Arts & Humanities,18,On campus,No,0,Weekly,11.6,7.6,2.6,3.54,58,Low
+RSU100290,Senior,Social Sciences,22,Off campus,No,0,Never,3.6,7.9,6.5,3.21,51,Moderate
+RSU100306,Sophomore,Health Sciences,20,On campus,No,0,Rarely,9.2,5.3,5.6,2.65,42,High
+RSU100335,Junior,Arts & Humanities,20,Off campus,Yes,7,Rarely,17.8,6.8,5.8,2.96,51,Moderate
+RSU100336,Junior,Engineering,20,Off campus,Yes,9,Never,16.9,7.3,3.3,3.25,44,High
+RSU100369,Junior,Engineering,21,On campus,No,0,Never,6.9,7.4,4.3,2.22,52,Low
+RSU100378,Sophomore,Health Sciences,24,Off campus,Yes,16,Weekly,13.2,7.0,5.7,2.91,50,High
+RSU100392,Senior,Social Sciences,21,Off campus,Yes,7,Weekly,16.4,7.3,5.9,2.92,55,Low
+RSU100397,Junior,Social Sciences,21,Off campus,No,0,Daily,20.0,7.3,3.9,3.52,53,Very high
+RSU100401,Sophomore,Natural Sciences,20,Off campus,Yes,17,Daily,23.0,8.0,2.1,3.46,46,Moderate
+RSU100408,First-year,Social Sciences,19,On campus,No,0,Weekly,15.0,6.8,2.9,3.45,58,Low
+RSU100411,Junior,Engineering,21,Off campus,No,0,Weekly,22.4,7.4,1.2,3.13,44,Moderate
+RSU100412,Sophomore,Business,21,On campus,Yes,25,Rarely,13.4,4.1,5.5,2.19,24,Moderate
+RSU100418,Sophomore,Arts & Humanities,19,On campus,No,0,Daily,15.0,7.8,3.1,3.1,41,High
+RSU100448,Junior,Engineering,21,Off campus,No,0,Never,6.9,7.6,3.4,3.16,62,Low
+RSU100458,First-year,Health Sciences,19,On campus,No,0,Weekly,17.0,6.8,2.3,3.69,49,Moderate
+RSU100481,Junior,Arts & Humanities,21,Off campus,Yes,9,Monthly,10.2,7.4,1.0,2.92,63,Very low
+RSU100484,Sophomore,Arts & Humanities,19,On campus,No,0,Rarely,8.7,6.5,6.2,2.39,39,Moderate
+RSU100487,Senior,Arts & Humanities,22,Off campus,Yes,11,Weekly,19.7,6.2,4.7,3.14,32,Moderate
+RSU100493,Senior,Health Sciences,22,Off campus,Yes,11,Monthly,14.3,6.9,3.4,2.49,44,Moderate
+RSU100539,Sophomore,Business,20,On campus,Yes,11,Monthly,13.9,5.3,5.9,1.9,44,Low
+RSU100540,Sophomore,Social Sciences,19,On campus,Yes,16,Weekly,10.7,8.3,3.6,2.93,52,High
+RSU100559,Senior,Business,27,Off campus,Yes,18,Monthly,8.6,7.6,6.7,2.96,53,Very low
+RSU100600,Junior,Social Sciences,21,Off campus,Yes,20,Never,9.7,6.6,7.3,2.59,53,High
+RSU100606,Junior,Business,20,Off campus,Yes,17,Daily,15.8,7.0,5.2,2.97,56,Low
+RSU100619,Sophomore,Arts & Humanities,20,On campus,Yes,14,Rarely,15.5,6.9,3.6,3.76,41,Very high
+RSU100623,Senior,Natural Sciences,21,Off campus,Yes,25,Never,11.6,6.9,5.4,3.01,44,Low
+RSU100641,Junior,Social Sciences,23,Off campus,No,0,Weekly,13.0,8.5,3.3,3.93,51,High
+RSU100654,First-year,Social Sciences,18,On campus,No,0,Monthly,12.3,6.9,5.0,3.17,49,Moderate
+RSU100686,Senior,Natural Sciences,22,Off campus,No,0,Monthly,15.2,6.0,3.6,3.99,56,High
+RSU100726,First-year,Arts & Humanities,20,Off campus,Yes,13,Never,10.1,6.9,3.3,2.39,59,Low
+RSU100739,Senior,Social Sciences,22,Off campus,No,0,Rarely,12.1,8.4,4.8,4.0,59,Low
+RSU100747,Sophomore,Natural Sciences,19,Off campus,No,0,Monthly,7.9,8.8,3.3,2.79,51,Moderate
+RSU100749,First-year,Arts & Humanities,21,On campus,Yes,15,Rarely,8.0,7.1,5.0,2.3,49,Very high
+RSU100755,Junior,Natural Sciences,21,On campus,No,0,Weekly,15.4,6.1,3.2,3.51,53,Low
+RSU100759,Senior,Business,21,Off campus,No,0,Monthly,15.1,5.7,5.1,3.76,56,Low
+RSU100786,Senior,Engineering,22,On campus,No,0,Rarely,19.5,7.4,3.9,3.83,48,Low
+RSU100813,First-year,Business,18,Off campus,Yes,16,Never,13.6,6.1,6.0,2.34,33,Very high
+RSU100846,First-year,Social Sciences,19,Off campus,No,0,Never,1.3,7.5,0.7,2.69,49,High
+RSU100874,Junior,Business,21,Off campus,No,0,Never,8.9,7.6,3.9,3.55,54,Low
+RSU100900,Junior,Social Sciences,22,On campus,Yes,20,Never,4.4,4.6,7.6,2.24,39,Low
+RSU100931,Junior,Engineering,21,Off campus,No,0,Weekly,21.5,6.4,5.2,3.05,53,Moderate
+RSU100937,First-year,Engineering,19,On campus,No,0,Never,8.3,10.4,1.5,3.1,49,High
+RSU100969,Sophomore,Business,19,On campus,No,0,Weekly,20.4,8.8,4.6,3.38,56,Moderate
+RSU100970,First-year,Social Sciences,18,On campus,No,0,Weekly,15.9,8.0,2.9,3.12,57,Moderate
+RSU100984,First-year,Health Sciences,20,On campus,No,0,Rarely,3.6,6.4,7.4,2.14,39,Very high
+RSU101020,First-year,Business,19,On campus,Yes,19,Never,5.6,7.3,4.8,2.38,48,Moderate
+RSU101068,Sophomore,Natural Sciences,21,On campus,Yes,18,Weekly,16.6,7.6,5.5,3.31,45,Moderate
+RSU101072,Sophomore,Natural Sciences,20,On campus,Yes,4,Rarely,6.3,7.9,6.3,1.96,46,Low
+RSU101077,Senior,Social Sciences,21,Off campus,No,0,Monthly,15.8,6.5,5.9,3.32,56,Moderate
+RSU101115,First-year,Engineering,18,On campus,Yes,14,Never,3.3,7.4,4.8,2.7,42,Moderate
+RSU101121,Sophomore,Social Sciences,20,On campus,Yes,18,Rarely,5.4,5.9,6.0,2.48,38,Moderate
+RSU101148,Junior,Engineering,21,On campus,No,0,Weekly,16.1,6.2,6.2,3.36,42,High
+RSU101185,Sophomore,Arts & Humanities,19,On campus,No,0,Monthly,13.0,6.6,4.2,3.37,46,Very high
+RSU101212,Junior,Business,21,On campus,No,0,Weekly,7.3,7.6,3.4,3.0,62,Moderate
+RSU101220,First-year,Arts & Humanities,18,On campus,Yes,14,Rarely,11.8,7.5,5.5,2.64,63,Low
+RSU101240,Junior,Natural Sciences,22,Off campus,No,0,Monthly,10.2,6.7,5.3,3.1,62,Very low
+RSU101252,Junior,Business,30,Off campus,Yes,17,Rarely,7.3,6.6,5.9,2.82,59,Moderate
+RSU101264,First-year,Natural Sciences,19,On campus,Yes,17,Rarely,12.1,7.6,5.1,3.43,35,Very high
+RSU101277,Senior,Arts & Humanities,22,On campus,No,0,Rarely,15.2,7.2,3.6,3.2,48,Low
+RSU101290,Senior,Natural Sciences,38,Off campus,Yes,18,Daily,20.9,5.8,3.7,3.58,53,Moderate
+RSU101326,Sophomore,Engineering,19,Off campus,No,0,Weekly,21.2,8.2,3.0,3.85,51,Moderate
+RSU101355,Senior,Engineering,22,On campus,Yes,19,Monthly,17.7,8.5,3.0,3.76,60,High
+RSU101360,First-year,Social Sciences,18,On campus,Yes,11,Rarely,4.7,7.3,6.5,2.37,31,Moderate
+RSU101370,Senior,Business,21,On campus,Yes,23,Monthly,8.4,6.6,4.1,2.16,45,Low
+RSU101380,Senior,Social Sciences,23,Off campus,No,0,Rarely,2.8,7.1,8.8,2.16,50,High
+RSU101383,First-year,Social Sciences,18,On campus,No,0,Never,12.4,6.4,7.0,2.05,38,Moderate
+RSU101397,First-year,Engineering,20,On campus,Yes,17,Weekly,15.0,6.9,3.6,2.67,48,Moderate
+RSU101405,Junior,Engineering,21,Off campus,Yes,14,Monthly,17.2,6.2,5.8,3.45,44,Moderate
+RSU101410,Junior,Health Sciences,20,Off campus,Yes,10,Daily,20.3,8.5,4.4,3.04,50,Low
+RSU101444,Junior,Health Sciences,20,Off campus,Yes,26,Rarely,7.3,7.1,5.0,2.74,48,Low
+RSU101446,Junior,Health Sciences,29,Off campus,No,0,Monthly,16.4,7.3,4.2,3.62,48,Very high
+RSU101449,First-year,Social Sciences,18,On campus,No,0,Monthly,10.7,5.9,8.1,2.42,46,Moderate
+RSU101464,Senior,Engineering,21,Off campus,Yes,25,Weekly,13.8,5.7,2.6,2.69,42,Moderate
+RSU101479,Senior,Health Sciences,28,Off campus,Yes,21,Monthly,22.0,5.8,4.7,3.02,50,Moderate
+RSU101494,Sophomore,Natural Sciences,21,On campus,No,0,Never,16.0,7.3,3.5,3.03,50,Moderate
+RSU101520,Sophomore,Engineering,19,Off campus,No,0,Monthly,15.8,9.0,4.8,3.79,63,Very low
+RSU101523,First-year,Engineering,19,On campus,Yes,25,Rarely,14.9,8.2,4.0,3.27,48,Moderate
+RSU101542,First-year,Engineering,19,Off campus,No,0,Rarely,18.2,7.3,1.7,3.86,55,High
+RSU101549,Senior,Health Sciences,22,Off campus,Yes,18,Rarely,9.3,6.0,5.8,2.57,30,High
+RSU101555,Sophomore,Business,19,Off campus,Yes,21,Monthly,12.3,6.2,4.9,3.47,51,Low
+RSU101568,First-year,Engineering,20,On campus,Yes,9,Weekly,17.1,8.1,5.6,2.55,54,Very low
+RSU101573,First-year,Business,18,On campus,No,0,Weekly,14.4,9.0,1.3,3.09,70,Low
+RSU101577,First-year,Business,19,On campus,Yes,23,Daily,13.3,4.9,4.3,2.49,37,High
+RSU101585,Senior,Business,21,On campus,No,0,Weekly,13.0,8.2,5.4,3.46,51,Moderate
+RSU101586,Sophomore,Business,20,Off campus,Yes,26,Weekly,12.4,8.3,2.3,3.2,54,High
+RSU101625,Junior,Arts & Humanities,20,Off campus,Yes,16,Monthly,10.9,5.9,6.5,2.88,43,High
+RSU101645,First-year,Arts & Humanities,20,Off campus,No,0,Daily,20.5,7.7,0.5,3.38,51,Moderate
+RSU101648,Junior,Arts & Humanities,21,Off campus,Yes,23,Weekly,10.9,7.3,3.8,3.44,45,High
+RSU101650,Sophomore,Business,20,On campus,Yes,12,Weekly,12.1,6.7,5.3,2.24,49,Moderate
+RSU101656,First-year,Arts & Humanities,18,On campus,No,0,Weekly,11.7,8.3,5.5,2.35,54,Low
+RSU101665,First-year,Business,18,On campus,No,0,Weekly,13.1,7.0,2.8,3.15,49,Moderate
+RSU101694,First-year,Social Sciences,18,On campus,No,0,Rarely,14.2,8.3,3.2,2.34,49,Low
+RSU101702,First-year,Business,19,On campus,No,0,Never,15.3,6.8,5.3,3.43,49,Low
+RSU101710,First-year,Health Sciences,20,On campus,Yes,11,Monthly,15.2,5.8,5.4,2.87,52,Low
+RSU101715,Senior,Arts & Humanities,21,On campus,No,0,Rarely,8.9,6.8,6.6,2.81,38,Moderate
+RSU101758,Junior,Social Sciences,20,Off campus,Yes,19,Monthly,17.2,5.7,7.7,3.42,43,Moderate
+RSU101760,Junior,Business,20,Off campus,No,0,Daily,22.9,9.5,1.8,3.08,45,Moderate
+RSU101764,Senior,Business,21,Off campus,Yes,12,Daily,21.3,7.0,2.7,2.91,40,Moderate
+RSU101771,Sophomore,Health Sciences,21,On campus,Yes,6,Daily,5.9,7.1,4.6,3.01,44,High
+RSU101786,Junior,Business,21,Off campus,No,0,Weekly,15.0,7.0,4.5,2.51,52,Moderate
+RSU101792,Sophomore,Engineering,19,On campus,Yes,11,Rarely,9.2,6.7,4.0,2.5,54,Moderate
+RSU101798,Junior,Business,20,Off campus,No,0,Weekly,11.4,7.6,4.6,3.28,53,Moderate
+RSU101800,Junior,Arts & Humanities,33,Off campus,No,0,Never,8.8,7.5,2.5,2.96,50,High
+RSU101804,First-year,Social Sciences,18,Off campus,Yes,4,Rarely,16.3,8.5,4.2,3.12,48,High
+RSU101838,First-year,Business,18,On campus,No,0,Weekly,17.2,8.6,4.9,2.93,54,Moderate
+RSU101841,Junior,Health Sciences,21,Off campus,No,0,Never,13.0,8.3,7.2,3.99,55,Moderate
+RSU101851,Sophomore,Social Sciences,19,Off campus,No,0,Daily,13.2,9.2,3.0,3.52,59,Low
+RSU101860,Senior,Engineering,22,On campus,No,0,Monthly,17.5,6.5,6.2,3.69,45,Low
+RSU101868,Junior,Business,21,Off campus,Yes,23,Weekly,14.2,6.2,6.1,2.67,41,High
+RSU101878,Sophomore,Social Sciences,20,On campus,Yes,18,Monthly,14.4,7.5,4.4,3.89,47,High
+RSU101882,Junior,Business,25,Off campus,Yes,17,Weekly,17.0,6.1,4.7,2.53,31,Moderate
+RSU101897,Sophomore,Business,20,On campus,Yes,15,Weekly,14.4,7.1,4.6,3.06,38,Low
+RSU101905,First-year,Business,19,Off campus,No,0,Weekly,24.5,6.9,3.2,3.36,49,Moderate
+RSU101933,Junior,Health Sciences,22,Off campus,No,0,Weekly,12.8,7.9,2.0,3.43,68,Low
+RSU101938,First-year,Business,18,Off campus,No,0,Daily,15.9,5.8,6.2,2.85,32,Moderate
+RSU101941,Sophomore,Health Sciences,19,On campus,No,0,Weekly,21.3,7.0,4.2,3.87,47,Low
+RSU101961,Senior,Business,24,On campus,Yes,9,Weekly,19.2,8.9,6.7,3.28,59,Low
+RSU101978,Junior,Natural Sciences,21,On campus,No,0,Weekly,20.0,8.4,3.2,3.83,49,Moderate
+RSU101982,Senior,Business,22,Off campus,No,0,Monthly,18.3,7.1,6.1,3.49,44,Low
+RSU101988,Senior,Natural Sciences,21,Off campus,Yes,18,Monthly,11.4,8.0,7.6,3.15,43,Moderate
+RSU101991,Junior,Business,21,Off campus,Yes,18,Daily,19.4,7.1,4.3,3.64,56,Low
+RSU102019,Senior,Business,21,Off campus,No,0,Rarely,7.7,6.8,6.2,2.67,48,Moderate
+RSU102037,First-year,Natural Sciences,23,Off campus,No,0,Never,6.4,7.0,5.1,2.41,42,Very high
+RSU102039,Junior,Arts & Humanities,20,Off campus,No,0,Daily,18.1,5.8,6.9,3.34,46,High
+RSU102153,Senior,Engineering,22,Off campus,No,0,Monthly,16.1,7.7,3.6,3.66,54,Moderate
+RSU102157,First-year,Business,18,On campus,No,0,Daily,10.2,6.1,5.1,3.26,49,Moderate
+RSU102189,First-year,Business,19,Off campus,No,0,Monthly,19.2,8.5,4.7,3.94,51,Moderate
+RSU102212,First-year,Arts & Humanities,18,On campus,Yes,16,Weekly,16.9,8.1,3.3,3.68,43,High
+RSU102222,Junior,Health Sciences,20,Off campus,Yes,20,Never,0.0,6.5,5.0,1.84,45,High
+RSU102230,Sophomore,Health Sciences,19,On campus,No,0,Never,12.4,6.4,7.4,2.97,42,High
+RSU102240,Senior,Health Sciences,34,On campus,No,0,Rarely,3.4,7.8,4.2,3.11,48,Moderate
+RSU102242,First-year,Social Sciences,19,Off campus,No,0,Weekly,15.9,8.1,2.7,3.15,50,High
+RSU102256,First-year,Social Sciences,18,Off campus,Yes,9,Weekly,9.2,8.8,0.3,3.01,62,Very low
+RSU102260,Sophomore,Arts & Humanities,19,On campus,No,0,Rarely,13.9,7.1,2.2,2.78,57,High
+RSU102261,Sophomore,Health Sciences,19,On campus,Yes,16,Monthly,13.6,6.8,5.0,3.51,36,Very high
+RSU102266,First-year,Engineering,20,On campus,Yes,19,Monthly,16.4,7.2,3.9,2.9,55,Moderate
+RSU102317,Senior,Natural Sciences,21,Off campus,No,0,Rarely,13.2,9.0,7.7,3.42,56,Moderate
+RSU102332,Junior,Social Sciences,20,Off campus,No,0,Monthly,14.7,6.5,6.1,2.66,49,Moderate
+RSU102351,First-year,Natural Sciences,18,On campus,No,0,Rarely,15.0,7.5,5.3,2.61,54,Low
+RSU102410,First-year,Social Sciences,19,On campus,Yes,13,Weekly,20.7,7.2,6.1,3.76,39,Very high
+RSU102432,Junior,Business,23,Off campus,No,0,Weekly,19.7,7.8,4.9,3.11,48,Moderate
+RSU102446,Sophomore,Health Sciences,20,On campus,No,0,Weekly,20.7,8.9,2.6,3.96,59,Very high
+RSU102462,Sophomore,Arts & Humanities,19,Off campus,No,0,Weekly,3.6,6.6,6.1,2.21,36,High
+RSU102497,Junior,Business,21,Off campus,Yes,19,Rarely,2.9,8.2,8.1,2.1,51,Low
+RSU102501,Sophomore,Natural Sciences,19,Off campus,No,0,Monthly,15.7,7.2,3.3,3.68,64,Moderate
+RSU102510,First-year,Social Sciences,19,On campus,No,0,Monthly,13.6,6.2,8.0,3.46,42,High
+RSU102517,First-year,Engineering,19,Off campus,Yes,22,Never,6.7,7.0,4.7,2.22,36,High
+RSU102521,Junior,Business,20,Off campus,No,0,Never,8.9,8.7,3.4,2.88,61,Moderate
+RSU102526,Senior,Social Sciences,23,Off campus,Yes,17,Weekly,13.1,5.3,3.9,3.35,41,Very high
+RSU102529,Junior,Business,20,Off campus,No,0,Monthly,15.9,8.6,3.8,3.23,56,Moderate
+RSU102545,Senior,Health Sciences,22,Off campus,No,0,Never,9.1,5.6,5.2,3.18,43,Moderate
+RSU102549,Senior,Social Sciences,21,Off campus,No,0,Weekly,24.2,10.1,7.0,3.74,52,Low
+RSU102553,Junior,Business,20,Off campus,Yes,22,Rarely,7.9,6.9,5.5,2.45,58,Low
+RSU102566,First-year,Business,18,On campus,No,0,Monthly,20.3,5.4,2.2,3.0,52,Very low
+RSU102568,Junior,Health Sciences,21,On campus,Yes,15,Weekly,17.6,7.2,0.6,2.43,61,Moderate
+RSU102583,Senior,Social Sciences,27,Off campus,No,0,Weekly,13.4,7.5,5.5,2.53,39,Moderate
+RSU102594,First-year,Business,18,On campus,Yes,8,Monthly,4.3,7.2,2.7,2.63,43,Moderate
+RSU102601,First-year,Engineering,20,On campus,Yes,21,Daily,13.7,5.4,4.9,2.47,61,Moderate
+RSU102617,Senior,Engineering,22,Off campus,Yes,22,Monthly,13.7,6.9,4.7,3.04,41,Very high
+RSU102641,Sophomore,Health Sciences,19,On campus,No,0,Weekly,21.0,6.3,2.6,3.05,41,Moderate
+RSU102660,First-year,Arts & Humanities,19,On campus,Yes,16,Weekly,10.5,8.0,5.1,2.85,51,High
+RSU102673,First-year,Engineering,20,On campus,Yes,23,Rarely,12.9,6.8,5.0,2.96,34,High
+RSU102674,Junior,Health Sciences,25,Off campus,No,0,Never,13.7,7.7,6.1,2.98,45,Moderate
+RSU102705,Junior,Business,21,On campus,Yes,12,Monthly,12.9,6.7,4.9,2.93,39,Very high
+RSU102745,Senior,Business,22,On campus,No,0,Rarely,13.4,7.3,6.9,3.5,56,Very low
+RSU102750,Sophomore,Arts & Humanities,19,Off campus,No,0,Daily,18.4,6.6,4.8,2.98,55,Low
+RSU102751,First-year,Health Sciences,20,On campus,No,0,Weekly,13.5,5.9,6.4,3.23,44,High
+RSU102754,Sophomore,Arts & Humanities,30,Off campus,Yes,16,Monthly,12.2,7.3,2.0,3.2,50,Moderate
+RSU102841,Senior,Social Sciences,34,Off campus,No,0,Daily,18.2,6.6,3.2,3.27,42,Low
+RSU102859,First-year,Arts & Humanities,19,Off campus,No,0,Daily,18.4,5.2,4.7,2.65,40,High
+RSU102871,First-year,Social Sciences,20,On campus,Yes,27,Never,0.0,4.3,4.3,1.96,39,Low
+RSU102885,Senior,Social Sciences,25,Off campus,Yes,21,Daily,17.4,7.1,4.0,2.59,41,Moderate
+RSU102888,Senior,Health Sciences,21,Off campus,Yes,18,Monthly,16.5,8.7,0.6,3.83,56,Moderate
+RSU102908,First-year,Health Sciences,20,Off campus,No,0,Rarely,15.8,6.1,6.1,3.18,48,High
+RSU102914,Senior,Arts & Humanities,21,Off campus,Yes,13,Weekly,18.6,6.2,6.0,3.64,31,Very high
+RSU102915,Sophomore,Social Sciences,20,Off campus,No,0,Rarely,7.7,8.3,5.9,3.13,40,High
+RSU102927,First-year,Engineering,18,Off campus,Yes,11,Never,8.9,7.6,3.9,2.98,44,High
+RSU102935,Junior,Arts & Humanities,21,Off campus,Yes,15,Rarely,2.1,6.3,3.9,3.08,41,Moderate
+RSU102950,Junior,Business,20,On campus,Yes,21,Rarely,8.2,6.5,7.2,2.8,36,High
+RSU102963,Junior,Health Sciences,20,Off campus,No,0,Monthly,7.4,5.9,4.8,2.9,43,Moderate
+RSU102972,Junior,Arts & Humanities,20,Off campus,Yes,28,Daily,14.9,7.9,2.8,3.4,52,Moderate
+RSU102999,First-year,Health Sciences,29,On campus,Yes,6,Monthly,11.5,6.7,2.6,2.99,56,Low
+RSU103005,Junior,Business,20,Off campus,Yes,13,Weekly,17.5,6.8,7.1,3.28,37,Moderate
+RSU103029,First-year,Health Sciences,19,On campus,No,0,Rarely,9.2,9.0,2.2,3.55,67,Moderate
+RSU103041,First-year,Arts & Humanities,18,On campus,No,0,Never,11.4,6.5,6.1,3.06,36,Moderate
+RSU103045,First-year,Engineering,19,On campus,No,0,Daily,22.3,8.4,5.6,3.76,59,Moderate
+RSU103072,Sophomore,Business,19,Off campus,Yes,22,Daily,12.7,5.6,4.4,2.14,51,Low
+RSU103094,Junior,Natural Sciences,20,On campus,No,0,Monthly,12.0,7.4,5.9,3.61,52,Moderate
+RSU103103,First-year,Engineering,19,On campus,Yes,18,Weekly,14.5,4.8,5.5,2.21,51,Moderate
+RSU103140,Junior,Arts & Humanities,20,On campus,No,0,Monthly,17.3,6.5,6.2,2.31,48,Moderate
+RSU103146,Junior,Business,20,Off campus,Yes,16,Rarely,9.9,6.2,5.3,2.43,35,High
+RSU103153,Junior,Social Sciences,33,Off campus,Yes,12,Daily,14.3,5.9,2.6,3.2,50,Moderate
+RSU103155,Senior,Social Sciences,22,Off campus,Yes,13,Weekly,21.6,6.4,5.7,3.48,29,High
+RSU103171,First-year,Arts & Humanities,19,On campus,No,0,Rarely,16.3,7.6,4.4,2.73,41,High
+RSU103192,Sophomore,Social Sciences,20,Off campus,Yes,20,Monthly,8.5,7.9,1.2,3.39,52,Very high
+RSU103212,Senior,Health Sciences,21,Off campus,Yes,10,Weekly,16.4,6.8,5.3,3.24,45,Low
+RSU103234,Junior,Arts & Humanities,22,On campus,Yes,12,Monthly,20.5,7.8,4.9,3.23,50,Moderate
+RSU103246,Sophomore,Business,19,On campus,No,0,Weekly,8.5,6.1,4.0,2.54,44,High
+RSU103265,First-year,Business,18,Off campus,Yes,10,Weekly,20.0,6.8,8.3,2.88,43,Moderate
+RSU103293,First-year,Natural Sciences,19,On campus,No,0,Monthly,12.1,7.2,2.9,3.12,43,Moderate
+RSU103320,Sophomore,Natural Sciences,19,On campus,Yes,27,Monthly,8.7,5.7,5.1,1.94,48,Low
+RSU103364,Junior,Natural Sciences,20,On campus,No,0,Rarely,15.5,7.7,2.2,3.79,57,Moderate
+RSU103374,Junior,Arts & Humanities,21,Off campus,Yes,22,Rarely,1.6,7.3,4.1,1.44,62,Moderate
+RSU103378,Senior,Business,21,On campus,Yes,18,Daily,5.9,8.4,4.2,2.43,46,Low
+RSU103397,Sophomore,Business,21,On campus,No,0,Never,7.3,6.5,6.0,2.64,34,High
+RSU103411,Sophomore,Engineering,19,On campus,Yes,13,Monthly,12.3,8.2,4.7,2.75,59,Low
+RSU103412,First-year,Business,20,On campus,No,0,Never,11.1,5.5,8.7,2.8,22,High
+RSU103443,First-year,Natural Sciences,22,On campus,No,0,Rarely,8.3,7.5,3.9,2.81,58,Moderate
+RSU103493,Junior,Engineering,21,Off campus,Yes,17,Daily,22.1,6.1,4.9,3.24,33,High
+RSU103499,Senior,Business,21,Off campus,Yes,20,Rarely,5.4,7.7,8.1,2.22,30,High
+RSU103507,Senior,Health Sciences,22,Off campus,Yes,26,Monthly,15.6,6.7,4.8,2.92,58,Very low
+RSU103538,Junior,Engineering,21,Off campus,No,0,Weekly,26.3,7.4,4.7,3.87,46,Moderate
+RSU103542,Sophomore,Health Sciences,24,Off campus,Yes,26,Daily,14.3,5.5,3.9,2.6,36,Very high
+RSU103559,First-year,Natural Sciences,18,On campus,No,0,Weekly,16.4,8.1,4.1,3.3,39,Moderate
+RSU103569,First-year,Arts & Humanities,18,On campus,No,0,Weekly,13.8,5.6,7.4,3.21,38,Moderate
+RSU103572,Junior,Natural Sciences,21,Off campus,Yes,4,Rarely,9.5,4.5,9.5,2.22,48,High
+RSU103573,Sophomore,Natural Sciences,20,On campus,Yes,18,Weekly,11.2,5.6,8.5,2.68,58,High
+RSU103581,Junior,Health Sciences,20,Off campus,No,0,Weekly,16.8,6.8,4.3,3.47,43,High
+RSU103618,Junior,Engineering,33,Off campus,No,0,Rarely,18.3,8.1,5.5,3.71,51,Low
+RSU103642,First-year,Social Sciences,21,Off campus,No,0,Rarely,4.1,9.8,5.3,3.17,66,Low
+RSU103648,First-year,Natural Sciences,19,On campus,No,0,Never,11.5,7.8,5.0,2.65,45,High
+RSU103655,Senior,Arts & Humanities,22,On campus,Yes,16,Never,5.0,5.4,8.6,2.2,46,Low
+RSU103670,Junior,Social Sciences,20,Off campus,Yes,16,Weekly,10.3,6.8,4.5,2.82,53,Moderate
+RSU103684,Senior,Natural Sciences,22,Off campus,No,0,Daily,19.5,7.5,4.7,3.99,70,Moderate
+RSU103699,Senior,Social Sciences,22,Off campus,No,0,Daily,14.5,6.8,6.3,2.79,44,Moderate
+RSU103701,Junior,Social Sciences,21,On campus,Yes,15,Rarely,7.9,7.2,2.9,2.88,53,Low
+RSU103734,Sophomore,Business,19,Off campus,Yes,17,Monthly,9.7,7.1,4.2,2.14,38,Moderate
+RSU103736,Junior,Engineering,21,Off campus,No,0,Rarely,11.8,6.9,4.5,3.04,45,High
+RSU103747,Senior,Health Sciences,22,Off campus,No,0,Rarely,14.7,7.7,4.1,3.47,57,High
+RSU103757,Junior,Health Sciences,21,Off campus,No,0,Never,9.1,7.9,6.6,2.0,55,High
+RSU103781,Senior,Social Sciences,22,On campus,Yes,27,Daily,17.5,8.0,3.6,3.67,44,High
+RSU103802,First-year,Health Sciences,18,On campus,Yes,20,Weekly,18.9,6.3,6.9,3.16,41,High
+RSU103813,Sophomore,Social Sciences,19,On campus,No,0,Monthly,18.4,8.5,4.4,3.73,60,Moderate
+RSU103814,Junior,Natural Sciences,33,On campus,Yes,26,Rarely,1.8,5.3,6.6,1.71,49,Moderate
+RSU103828,First-year,Business,19,On campus,No,0,Weekly,15.8,8.6,2.4,3.7,47,Low
+RSU103841,Senior,Arts & Humanities,27,On campus,Yes,14,Rarely,8.2,7.7,5.6,2.3,50,Moderate
+RSU103857,First-year,Social Sciences,18,On campus,No,0,Weekly,20.7,8.2,5.4,3.56,58,Moderate
+RSU103861,First-year,Engineering,18,On campus,No,0,Rarely,9.9,6.2,6.8,2.69,65,Moderate
+RSU103866,Sophomore,Social Sciences,19,On campus,No,0,Weekly,18.5,8.6,5.4,3.79,51,Moderate
+RSU103889,Sophomore,Natural Sciences,19,On campus,No,0,Weekly,12.2,7.6,5.5,2.97,52,High
+RSU103926,Junior,Health Sciences,21,Off campus,Yes,20,Rarely,3.8,7.2,7.1,2.32,48,Moderate
+RSU103948,Sophomore,Arts & Humanities,19,On campus,Yes,10,Rarely,9.7,6.7,6.1,2.17,35,High
+RSU103957,First-year,Business,19,On campus,Yes,4,Never,6.5,6.6,4.1,2.24,45,Moderate
+RSU103965,Sophomore,Engineering,19,On campus,Yes,17,Monthly,12.2,5.6,7.5,3.2,48,Moderate
+RSU103966,First-year,Health Sciences,18,On campus,Yes,21,Monthly,13.8,8.0,5.3,3.53,46,Low
+RSU103980,Sophomore,Engineering,22,Off campus,No,0,Monthly,19.0,8.3,4.9,2.98,58,Low
+RSU103994,Sophomore,Engineering,20,On campus,No,0,Daily,18.9,7.5,5.1,4.0,47,Moderate
+RSU103998,Sophomore,Natural Sciences,19,On campus,No,0,Weekly,21.5,6.4,4.6,4.0,37,High
+RSU104002,Senior,Engineering,21,Off campus,No,0,Monthly,19.6,8.4,2.7,3.82,47,Moderate
+RSU104010,Sophomore,Natural Sciences,20,On campus,Yes,15,Never,4.8,6.1,5.0,1.93,40,High
+RSU104015,Junior,Business,22,On campus,Yes,15,Rarely,8.7,7.8,3.9,3.08,53,Moderate
+RSU104022,Senior,Business,21,Off campus,Yes,16,Weekly,17.3,6.1,1.5,3.35,53,Low
+RSU104028,Senior,Social Sciences,21,Off campus,Yes,12,Monthly,12.3,7.7,2.8,2.8,44,Very low
+RSU104033,First-year,Social Sciences,19,On campus,Yes,10,Daily,22.5,7.4,3.4,4.0,65,Low
+RSU104037,First-year,Engineering,18,Off campus,Yes,17,Monthly,16.6,7.6,5.3,3.1,51,Moderate
+RSU104039,Sophomore,Engineering,19,Off campus,No,0,Monthly,21.2,9.3,5.1,3.64,61,Moderate
+RSU104048,Sophomore,Business,19,On campus,No,0,Monthly,13.4,7.2,4.9,3.41,46,Moderate
+RSU104082,Junior,Social Sciences,22,Off campus,No,0,Rarely,8.8,7.6,7.4,2.77,49,Moderate
+RSU104091,Junior,Health Sciences,20,Off campus,Yes,18,Monthly,9.8,5.9,7.8,2.54,50,High
+RSU104130,Sophomore,Business,29,Off campus,No,0,Never,17.4,8.7,4.7,3.39,51,Low
+RSU104191,Senior,Engineering,21,On campus,Yes,23,Rarely,11.0,7.9,5.0,2.89,55,Moderate
+RSU104202,Junior,Natural Sciences,25,On campus,No,0,Weekly,19.2,10.1,6.0,4.0,66,Very low
+RSU104207,Senior,Social Sciences,24,On campus,Yes,16,Rarely,15.0,7.8,3.6,2.93,38,Moderate
+RSU104213,Senior,Engineering,21,On campus,Yes,16,Weekly,18.2,5.6,5.7,2.98,41,High
+RSU104223,Senior,Business,22,Off campus,Yes,15,Never,6.4,7.9,6.8,2.31,48,Low
+RSU104237,Senior,Engineering,21,Off campus,No,0,Weekly,17.7,8.1,7.6,3.16,64,Moderate
+RSU104271,Junior,Engineering,20,On campus,Yes,29,Weekly,21.1,7.8,4.6,3.34,49,High
+RSU104278,Junior,Natural Sciences,20,Off campus,No,0,Rarely,13.1,7.0,5.4,3.86,36,High
+RSU104280,Junior,Engineering,21,Off campus,Yes,5,Monthly,13.9,7.4,5.3,3.2,42,Moderate
+RSU104287,Sophomore,Health Sciences,20,Off campus,Yes,14,Rarely,15.3,5.9,5.0,2.79,39,High
+RSU104292,Sophomore,Business,21,Off campus,No,0,Monthly,18.2,7.5,7.0,2.92,41,High
+RSU104312,Senior,Natural Sciences,21,Off campus,Yes,18,Weekly,13.7,7.8,4.3,2.92,54,Very high
+RSU104313,First-year,Business,19,On campus,Yes,12,Monthly,20.5,6.2,4.6,3.02,42,High
+RSU104331,Sophomore,Health Sciences,19,On campus,No,0,Never,5.6,7.9,4.4,2.77,49,Low
+RSU104343,Senior,Business,21,On campus,Yes,20,Monthly,16.5,7.6,3.5,3.38,48,Moderate
+RSU104362,Junior,Arts & Humanities,20,On campus,No,0,Rarely,10.1,6.7,4.6,2.94,39,Very high
+RSU104367,Sophomore,Business,19,On campus,No,0,Monthly,11.6,8.2,2.9,2.78,47,Moderate
+RSU104380,Sophomore,Natural Sciences,21,On campus,No,0,Monthly,17.2,7.1,5.4,3.07,44,High
+RSU104383,Senior,Health Sciences,22,On campus,Yes,28,Weekly,8.2,7.4,5.0,3.0,40,Moderate
+RSU104400,First-year,Business,18,On campus,No,0,Rarely,11.3,7.7,2.6,3.5,46,High
+RSU104405,First-year,Business,19,On campus,No,0,Never,13.8,8.1,4.7,3.01,51,Moderate
+RSU104417,Sophomore,Social Sciences,21,Off campus,No,0,Monthly,16.1,5.5,6.6,2.91,48,Very high
+RSU104429,Senior,Business,21,Off campus,Yes,26,Weekly,13.2,7.8,3.2,2.88,43,Moderate
+RSU104437,Junior,Social Sciences,21,On campus,Yes,24,Daily,15.1,7.9,4.4,3.45,54,High
+RSU104457,Junior,Natural Sciences,21,On campus,Yes,18,Monthly,10.8,7.8,5.3,3.15,52,Moderate
+RSU104458,Sophomore,Natural Sciences,19,On campus,No,0,Daily,22.9,7.3,4.6,3.07,46,Moderate
+RSU104459,Junior,Business,22,Off campus,Yes,4,Never,11.0,8.6,2.9,3.29,63,Very low
+RSU104475,Sophomore,Engineering,21,Off campus,Yes,19,Weekly,16.2,7.0,3.5,2.77,38,Moderate
+RSU104522,Senior,Health Sciences,21,Off campus,Yes,20,Rarely,6.3,6.7,6.0,2.57,48,Low
+RSU104526,Senior,Social Sciences,22,Off campus,Yes,16,Rarely,16.5,6.8,5.5,2.77,34,Moderate
+RSU104537,Sophomore,Business,19,Off campus,Yes,19,Monthly,9.9,7.6,6.3,2.28,39,Moderate
+RSU104574,Junior,Business,20,Off campus,No,0,Monthly,17.5,6.4,6.5,2.72,38,High
+RSU104584,Junior,Social Sciences,20,Off campus,Yes,19,Weekly,9.7,8.1,7.0,3.11,36,Very high
+RSU104619,Sophomore,Arts & Humanities,19,On campus,Yes,18,Daily,23.1,5.4,8.0,2.67,26,High
+RSU104635,Sophomore,Engineering,19,Off campus,No,0,Monthly,24.3,7.9,1.6,4.0,59,Moderate
+RSU104652,Sophomore,Business,20,On campus,No,0,Weekly,20.8,7.3,1.6,4.0,41,Moderate
+RSU104656,Senior,Arts & Humanities,21,Off campus,Yes,14,Daily,21.6,6.8,4.0,2.91,52,High
+RSU104683,First-year,Natural Sciences,20,On campus,No,0,Weekly,15.6,5.1,4.1,2.63,27,High
+RSU104685,Senior,Arts & Humanities,21,Off campus,Yes,25,Never,1.7,5.8,3.5,1.88,40,Moderate
+RSU104691,Junior,Natural Sciences,21,Off campus,Yes,20,Monthly,15.3,8.2,1.3,3.18,48,Moderate
+RSU104707,Sophomore,Social Sciences,20,Off campus,No,0,Never,6.3,7.4,5.4,2.76,59,Moderate
+RSU104708,Senior,Arts & Humanities,22,On campus,Yes,23,Monthly,10.8,8.9,3.7,2.87,56,Moderate
+RSU104711,Senior,Natural Sciences,21,On campus,Yes,18,Rarely,10.9,8.8,2.9,2.62,30,Moderate
+RSU104760,Junior,Natural Sciences,20,Off campus,No,0,Rarely,11.5,7.8,4.0,3.3,59,Low
+RSU104767,Senior,Business,21,Off campus,Yes,19,Rarely,1.0,6.2,6.1,1.96,41,Low
+RSU104771,Senior,Arts & Humanities,22,Off campus,Yes,19,Monthly,15.1,7.3,5.0,3.04,48,Low
+RSU104793,Sophomore,Engineering,19,Off campus,No,0,Monthly,8.5,7.4,6.6,3.43,44,High
+RSU104799,Junior,Social Sciences,22,Off campus,No,0,Monthly,10.7,7.2,3.4,2.6,60,Moderate
+RSU104802,First-year,Natural Sciences,18,On campus,Yes,17,Monthly,9.1,8.3,4.7,2.2,48,High
+RSU104804,Senior,Business,21,On campus,Yes,12,Rarely,13.1,6.4,4.5,3.33,51,Low
+RSU104809,First-year,Arts & Humanities,18,On campus,No,0,Monthly,8.7,6.7,6.2,3.09,50,Low
+RSU104813,First-year,Arts & Humanities,18,On campus,No,0,Monthly,18.7,7.5,4.8,3.05,49,Low
+RSU104847,Sophomore,Health Sciences,20,Off campus,No,0,Weekly,17.7,6.8,6.7,3.48,46,Moderate
+RSU104852,Junior,Social Sciences,20,On campus,Yes,9,Daily,13.2,9.1,2.3,3.56,68,Moderate
+RSU104862,First-year,Engineering,20,On campus,No,0,Weekly,13.9,7.5,5.6,2.6,57,Moderate
+RSU104885,Sophomore,Business,21,On campus,No,0,Weekly,17.0,8.4,5.4,3.34,45,High
+RSU104888,Senior,Health Sciences,35,Off campus,Yes,11,Monthly,13.2,8.3,1.8,3.14,53,Moderate
+RSU104904,Senior,Engineering,21,On campus,No,0,Daily,29.1,4.2,6.6,3.43,36,High
+RSU104916,First-year,Business,20,On campus,Yes,23,Daily,25.2,6.4,2.7,3.52,56,Moderate
+RSU104923,Junior,Health Sciences,21,On campus,No,0,Daily,20.7,7.6,4.8,3.2,56,Low
+RSU104960,Senior,Social Sciences,24,Off campus,No,0,Monthly,9.8,8.3,1.1,3.38,63,Low
+RSU104991,First-year,Social Sciences,19,On campus,No,0,Weekly,19.2,7.9,4.5,3.39,47,Moderate
+RSU104995,Senior,Natural Sciences,21,Off campus,Yes,20,Weekly,12.0,8.3,3.4,3.18,51,Low
+RSU105003,Senior,Arts & Humanities,21,Off campus,Yes,20,Weekly,16.3,7.3,4.9,3.71,52,Low
+RSU105039,Sophomore,Engineering,19,On campus,No,0,Weekly,23.2,5.5,2.7,3.64,50,Moderate
+RSU105078,First-year,Natural Sciences,20,On campus,No,0,Monthly,17.6,8.9,5.8,3.04,44,High
+RSU105085,Junior,Health Sciences,20,Off campus,Yes,24,Monthly,8.2,7.1,5.0,3.02,44,High
+RSU105129,Senior,Social Sciences,22,On campus,Yes,14,Monthly,15.8,7.4,6.3,3.35,64,Moderate
+RSU105131,First-year,Engineering,20,On campus,No,0,Monthly,14.4,8.2,2.8,3.71,70,Very low
+RSU105192,Senior,Engineering,22,Off campus,No,0,Never,12.1,8.7,5.2,3.35,43,Moderate
+RSU105193,Junior,Natural Sciences,21,Off campus,No,0,Weekly,15.2,7.0,2.8,3.17,44,High
+RSU105218,Sophomore,Business,19,On campus,No,0,Never,4.7,7.7,5.0,2.96,46,High
+RSU105235,Junior,Health Sciences,25,On campus,Yes,12,Monthly,14.7,6.4,4.0,3.05,58,Moderate
+RSU105240,Senior,Engineering,21,On campus,Yes,19,Rarely,11.5,6.5,4.8,2.75,36,Low
+RSU105243,Junior,Business,20,Off campus,Yes,12,Never,7.3,7.6,3.8,1.51,33,High
+RSU105251,Sophomore,Natural Sciences,32,On campus,Yes,16,Weekly,12.3,6.7,2.0,2.69,50,High
+RSU105281,Junior,Health Sciences,20,Off campus,No,0,Weekly,19.3,7.1,3.9,3.66,42,Very high
+RSU105288,First-year,Social Sciences,20,On campus,No,0,Rarely,13.5,9.1,2.0,3.09,51,Moderate
+RSU105300,First-year,Social Sciences,18,Off campus,No,0,Never,3.0,5.9,4.8,1.87,45,High
+RSU105310,First-year,Business,19,On campus,Yes,13,Weekly,10.3,7.6,3.6,2.94,43,Moderate
+RSU105318,Junior,Social Sciences,20,Off campus,Yes,21,Rarely,1.2,6.1,3.0,2.45,35,High
+RSU105320,Sophomore,Business,21,Off campus,No,0,Weekly,18.5,6.0,5.2,2.89,47,Low
+RSU105334,Senior,Natural Sciences,35,On campus,No,0,Weekly,13.1,8.0,4.1,3.92,58,Moderate
+RSU105341,Senior,Arts & Humanities,22,On campus,No,0,Never,2.4,5.7,4.9,1.65,36,Moderate
+RSU105351,Senior,Business,24,Off campus,Yes,4,Weekly,18.6,8.5,2.6,3.36,56,Moderate
+RSU105361,Senior,Natural Sciences,21,Off campus,Yes,13,Weekly,16.8,7.2,1.9,3.28,42,Moderate
+RSU105362,First-year,Business,19,On campus,No,0,Never,13.3,8.7,4.7,3.06,69,Moderate
+RSU105371,Senior,Engineering,22,Off campus,Yes,15,Rarely,5.8,7.3,4.4,3.06,45,Moderate
+RSU105378,Junior,Arts & Humanities,22,On campus,No,0,Weekly,15.9,6.4,7.3,2.75,44,Moderate
+RSU105398,Sophomore,Engineering,20,On campus,No,0,Daily,26.9,6.7,5.5,3.26,42,Moderate
+RSU105400,Sophomore,Business,19,On campus,No,0,Rarely,10.7,5.8,5.1,2.49,39,Moderate
+RSU105402,Junior,Arts & Humanities,21,On campus,No,0,Weekly,18.9,6.7,7.7,3.41,52,Low
+RSU105403,Junior,Health Sciences,20,On campus,No,0,Weekly,18.8,7.7,5.8,3.03,50,Moderate
+RSU105431,Senior,Health Sciences,21,Off campus,No,0,Monthly,15.5,8.8,5.5,3.99,58,Moderate
+RSU105441,Senior,Health Sciences,23,Off campus,No,0,Weekly,11.8,5.9,6.3,2.37,22,Very high
+RSU105462,Junior,Social Sciences,21,On campus,Yes,24,Daily,17.7,7.8,3.0,3.69,32,Moderate
+RSU105465,Junior,Natural Sciences,20,Off campus,Yes,17,Daily,15.1,7.9,3.6,4.0,44,High
+RSU105468,First-year,Natural Sciences,19,On campus,Yes,23,Weekly,11.2,7.0,5.0,2.6,58,Moderate
+RSU105532,Sophomore,Health Sciences,19,Off campus,Yes,8,Never,9.0,6.9,3.8,2.55,49,Moderate
+RSU105536,First-year,Health Sciences,18,On campus,Yes,18,Never,9.3,6.2,5.7,1.88,38,Moderate
+RSU105539,First-year,Business,18,On campus,Yes,24,Weekly,4.4,8.5,6.6,2.11,32,Very high
+RSU105568,Senior,Natural Sciences,21,Off campus,Yes,5,Monthly,12.6,5.7,5.3,2.87,35,High
+RSU105575,First-year,Arts & Humanities,19,Off campus,No,0,Weekly,15.4,7.9,3.1,2.8,55,High
+RSU105599,Sophomore,Business,20,Off campus,Yes,21,Rarely,6.8,5.8,3.9,2.28,31,Very high
+RSU105609,First-year,Arts & Humanities,19,On campus,No,0,Daily,20.8,7.9,2.4,3.41,50,Moderate
+RSU105613,Junior,Engineering,20,Off campus,Yes,15,Never,8.4,6.4,6.1,2.48,41,Very high
+RSU105619,Sophomore,Health Sciences,21,Off campus,Yes,11,Never,2.4,5.4,7.1,2.14,45,Moderate
+RSU105636,First-year,Natural Sciences,19,On campus,No,0,Rarely,0.0,8.1,4.7,3.11,42,High
+RSU105655,Junior,Social Sciences,20,Off campus,Yes,17,Monthly,2.5,6.1,5.2,2.65,40,High
+RSU105679,First-year,Business,18,Off campus,Yes,16,Rarely,10.4,6.7,4.2,3.04,49,Low
+RSU105684,Sophomore,Natural Sciences,19,On campus,Yes,18,Never,7.2,7.5,4.6,2.42,61,Moderate
+RSU105696,Junior,Social Sciences,22,Off campus,Yes,12,Monthly,13.2,7.8,4.1,2.38,50,Moderate
+RSU105711,Sophomore,Social Sciences,19,On campus,No,0,Weekly,15.3,7.4,2.4,3.35,63,High
+RSU105732,First-year,Business,18,On campus,Yes,22,Daily,24.2,7.3,4.7,3.3,44,High
+RSU105736,First-year,Business,18,On campus,Yes,4,Rarely,10.3,6.9,7.5,2.84,55,Moderate
+RSU105743,Sophomore,Engineering,20,On campus,No,0,Rarely,16.0,6.8,5.4,2.95,48,Moderate
+RSU105744,Senior,Social Sciences,29,Off campus,Yes,14,Rarely,14.2,6.0,3.8,2.46,24,Very high
+RSU105767,Sophomore,Social Sciences,19,On campus,No,0,Never,8.5,5.1,6.4,2.86,26,High
+RSU105768,Senior,Social Sciences,21,On campus,No,0,Never,8.1,7.7,4.7,3.24,65,Low
+RSU105787,Junior,Health Sciences,21,Off campus,Yes,5,Rarely,11.6,6.5,5.8,3.02,55,Moderate
+RSU105800,Sophomore,Business,20,Off campus,No,0,Rarely,18.4,7.6,9.1,3.1,43,High
+RSU105804,First-year,Business,18,On campus,Yes,14,Weekly,7.0,7.5,4.2,3.33,47,Low
+RSU105856,Junior,Business,20,On campus,Yes,6,Daily,16.5,7.4,2.7,3.48,54,Moderate
+RSU105857,First-year,Social Sciences,20,Off campus,Yes,18,Weekly,5.4,6.3,5.0,3.36,37,High
+RSU105875,Sophomore,Natural Sciences,21,On campus,Yes,18,Monthly,13.2,7.5,3.1,3.49,54,Low
+RSU105877,Junior,Health Sciences,20,Off campus,No,0,Weekly,23.2,5.8,6.6,2.91,41,Moderate
+RSU105888,First-year,Arts & Humanities,18,On campus,No,0,Rarely,4.1,7.0,4.9,2.57,39,Moderate
+RSU105918,Sophomore,Arts & Humanities,19,On campus,Yes,16,Weekly,21.6,7.5,3.4,3.8,55,Moderate
+RSU105921,Junior,Business,21,Off campus,Yes,15,Monthly,12.9,8.0,6.9,3.24,44,High
+RSU105975,Junior,Engineering,21,Off campus,Yes,22,Monthly,16.9,6.1,3.3,2.98,49,Moderate
+RSU105987,Senior,Social Sciences,21,Off campus,Yes,15,Monthly,12.3,7.6,3.4,2.6,59,Moderate
+RSU105992,Junior,Natural Sciences,20,Off campus,No,0,Rarely,14.3,5.7,7.9,2.27,44,Low
+RSU105994,Sophomore,Business,19,Off campus,No,0,Never,9.1,6.1,8.8,2.17,34,High
+RSU106011,First-year,Natural Sciences,18,On campus,No,0,Weekly,17.4,7.6,2.6,3.03,45,Very high
+RSU106016,Sophomore,Arts & Humanities,33,On campus,No,0,Rarely,11.0,7.7,4.6,3.04,50,Low
+RSU106023,Junior,Arts & Humanities,21,Off campus,Yes,11,Rarely,10.4,6.0,5.0,3.15,34,High
+RSU106032,Senior,Health Sciences,21,On campus,Yes,25,Weekly,10.7,6.9,5.8,2.7,37,Very high
+RSU106036,Sophomore,Natural Sciences,19,On campus,No,0,Daily,19.6,7.9,3.2,3.67,55,Low
+RSU106066,Senior,Business,21,On campus,Yes,20,Rarely,14.3,7.7,6.0,2.96,51,Moderate
+RSU106080,First-year,Social Sciences,19,On campus,Yes,7,Weekly,9.9,6.0,8.2,3.42,42,Very high
+RSU106093,First-year,Business,20,On campus,Yes,27,Rarely,2.1,7.0,4.3,2.18,44,High
+RSU106103,Senior,Business,21,On campus,No,0,Weekly,16.3,5.6,7.6,3.31,36,High
+RSU106105,Senior,Business,21,Off campus,Yes,20,Weekly,15.6,6.0,5.4,3.27,34,Low
+RSU106144,First-year,Health Sciences,18,On campus,Yes,22,Rarely,9.6,6.0,7.0,2.75,38,Low
+RSU106146,Senior,Arts & Humanities,21,On campus,Yes,4,Weekly,16.0,6.6,6.2,3.16,32,Very high
+RSU106156,First-year,Business,19,On campus,Yes,26,Weekly,9.8,7.7,3.4,2.59,53,High
+RSU106199,Junior,Social Sciences,20,Off campus,No,0,Never,12.3,7.2,4.4,3.09,52,Low
+RSU106207,Junior,Natural Sciences,21,On campus,Yes,10,Rarely,8.1,7.0,5.0,2.58,44,Moderate
+RSU106241,Sophomore,Arts & Humanities,19,On campus,Yes,22,Weekly,11.0,5.2,7.6,2.7,44,Moderate
+RSU106253,Senior,Business,22,Off campus,Yes,21,Rarely,7.3,6.0,6.1,2.43,32,Moderate
+RSU106261,Junior,Social Sciences,23,Off campus,No,0,Rarely,14.3,7.9,3.2,3.17,47,Low
+RSU106292,Senior,Social Sciences,22,Off campus,Yes,19,Weekly,7.2,5.4,7.1,2.43,43,High
+RSU106294,Senior,Social Sciences,22,Off campus,Yes,5,Never,12.1,5.4,7.9,2.95,35,High
+RSU106301,Senior,Business,21,Off campus,No,0,Weekly,14.4,6.0,5.1,3.67,31,Very high
+RSU106333,Junior,Health Sciences,22,On campus,Yes,26,Rarely,17.4,7.9,7.6,3.01,60,High
+RSU106342,Junior,Arts & Humanities,20,On campus,No,0,Never,16.4,9.6,4.9,3.43,67,Moderate
+RSU106354,Junior,Business,24,Off campus,No,0,Never,6.3,8.1,6.7,2.74,42,High
+RSU106380,Sophomore,Engineering,21,On campus,Yes,16,Never,9.4,7.1,2.0,2.38,37,High
+RSU106410,Sophomore,Natural Sciences,20,On campus,Yes,14,Rarely,2.8,8.2,3.9,3.0,47,High
+RSU106415,Sophomore,Arts & Humanities,19,On campus,Yes,8,Weekly,19.1,7.6,6.8,3.04,40,High
+RSU106421,First-year,Engineering,18,On campus,No,0,Never,18.2,7.2,8.3,2.87,53,Moderate
+RSU106427,Sophomore,Business,19,Off campus,No,0,Weekly,19.2,7.8,4.8,3.22,42,Moderate
+RSU106428,Junior,Business,22,On campus,Yes,28,Monthly,16.5,6.4,5.7,3.42,44,Moderate
+RSU106439,First-year,Health Sciences,18,On campus,Yes,19,Never,5.3,6.9,3.6,2.66,37,Very high
+RSU106466,Senior,Natural Sciences,21,Off campus,Yes,15,Weekly,12.8,6.6,3.9,2.98,42,Moderate
+RSU106517,Sophomore,Natural Sciences,20,On campus,Yes,19,Never,1.7,8.1,7.1,2.85,47,Low
+RSU106533,Senior,Health Sciences,21,Off campus,No,0,Weekly,14.3,7.0,5.7,3.42,33,High
+RSU106543,Junior,Social Sciences,21,On campus,Yes,17,Weekly,8.2,8.3,2.1,3.87,61,Moderate
+RSU106554,First-year,Business,19,On campus,No,0,Monthly,22.3,6.1,3.7,3.26,53,Low
+RSU106568,Junior,Engineering,20,Off campus,No,0,Daily,24.7,8.6,3.5,3.61,53,High
+RSU106592,Junior,Social Sciences,22,Off campus,Yes,12,Daily,17.0,7.3,4.5,3.0,53,Moderate
+RSU106604,First-year,Engineering,27,On campus,No,0,Rarely,18.8,5.9,5.8,3.46,38,High
+RSU106609,Senior,Business,21,Off campus,Yes,14,Rarely,11.5,6.0,3.3,3.07,46,High
+RSU106632,Senior,Engineering,22,Off campus,No,0,Monthly,16.9,8.2,7.2,3.18,43,Very high
+RSU106653,Junior,Business,20,Off campus,Yes,16,Weekly,18.2,7.4,2.8,2.9,55,Moderate
+RSU106686,First-year,Natural Sciences,21,On campus,Yes,23,Weekly,14.9,6.8,5.6,2.02,51,Very low
+RSU106711,Sophomore,Social Sciences,21,On campus,Yes,21,Rarely,4.6,8.6,1.4,2.99,55,Moderate
+RSU106728,Sophomore,Health Sciences,20,On campus,No,0,Monthly,13.8,7.9,3.6,3.22,48,Moderate
+RSU106762,Sophomore,Health Sciences,19,On campus,No,0,Daily,18.9,8.2,1.0,3.65,55,High
+RSU106817,First-year,Social Sciences,19,On campus,No,0,Weekly,17.2,7.3,4.9,2.9,58,Low
+RSU106823,Senior,Health Sciences,23,On campus,Yes,22,Rarely,9.8,6.5,4.6,2.3,43,High
+RSU106828,Junior,Health Sciences,20,Off campus,Yes,16,Rarely,2.4,5.4,7.5,2.12,38,Moderate
+RSU106840,Junior,Arts & Humanities,21,Off campus,Yes,27,Monthly,15.5,7.3,7.4,3.35,46,Moderate
+RSU106850,Junior,Engineering,23,Off campus,Yes,8,Rarely,13.5,7.6,7.6,2.4,30,Very high
+RSU106852,First-year,Natural Sciences,18,On campus,Yes,17,Rarely,9.0,6.6,5.3,1.95,46,Low
+RSU106877,Senior,Arts & Humanities,21,Off campus,No,0,Daily,14.3,7.6,2.4,3.29,41,Moderate
+RSU106886,Senior,Arts & Humanities,21,On campus,Yes,16,Weekly,9.1,7.2,6.2,2.89,55,Moderate
+RSU106921,Sophomore,Social Sciences,19,On campus,Yes,16,Rarely,12.7,6.0,5.1,3.2,50,High
+RSU106929,Junior,Natural Sciences,20,Off campus,No,0,Weekly,19.5,6.3,5.1,3.06,37,Very high
+RSU106954,Sophomore,Business,21,On campus,Yes,12,Monthly,19.3,6.6,3.0,2.86,32,High
+RSU106965,Senior,Business,22,Off campus,No,0,Weekly,20.7,6.0,1.9,3.54,25,Very high
+RSU106966,Junior,Arts & Humanities,20,Off campus,Yes,22,Monthly,17.7,6.7,5.7,2.77,40,Moderate
+RSU107007,First-year,Arts & Humanities,19,On campus,No,0,Never,13.2,6.5,4.6,2.88,58,Moderate
+RSU107008,First-year,Health Sciences,19,On campus,No,0,Monthly,19.8,6.1,4.4,2.95,60,Moderate
+RSU107020,Senior,Social Sciences,22,Off campus,No,0,Monthly,30.3,9.1,1.0,4.0,53,Very low
+RSU107022,Senior,Engineering,21,Off campus,Yes,12,Rarely,12.8,8.4,2.4,3.45,56,High
+RSU107051,Junior,Business,20,On campus,No,0,Weekly,17.4,7.0,3.0,3.79,65,Very low
+RSU107059,First-year,Health Sciences,18,Off campus,Yes,15,Rarely,2.4,6.6,5.0,2.51,43,Low
+RSU107063,First-year,Social Sciences,19,On campus,No,0,Weekly,11.5,8.2,3.7,3.0,51,Moderate
+RSU107081,Sophomore,Engineering,20,On campus,No,0,Monthly,15.4,8.5,5.9,3.09,53,Moderate
+RSU107098,Senior,Natural Sciences,22,Off campus,No,0,Weekly,20.4,7.6,3.9,3.69,65,Low
+RSU107115,First-year,Social Sciences,19,On campus,No,0,Never,16.4,5.8,5.0,2.53,35,High
+RSU107134,Junior,Business,21,On campus,No,0,Weekly,15.1,7.8,4.8,3.01,45,High
+RSU107142,Sophomore,Social Sciences,19,On campus,Yes,6,Weekly,12.6,7.7,4.0,2.91,56,Low
+RSU107151,Senior,Natural Sciences,21,On campus,No,0,Monthly,14.6,6.1,6.0,2.86,36,Moderate
+RSU107202,Senior,Natural Sciences,21,Off campus,Yes,23,Daily,15.9,7.5,1.8,3.71,50,Moderate
+RSU107220,Sophomore,Engineering,25,Off campus,No,0,Rarely,17.5,6.1,4.8,3.42,42,Moderate
+RSU107226,First-year,Business,22,Off campus,No,0,Weekly,16.1,7.9,4.9,2.9,53,Moderate
+RSU107237,First-year,Health Sciences,20,Off campus,No,0,Daily,23.5,6.5,4.1,2.87,44,Moderate
+RSU107276,First-year,Health Sciences,18,On campus,No,0,Daily,14.1,7.6,3.5,2.81,57,Low
+RSU107283,First-year,Natural Sciences,20,On campus,No,0,Weekly,24.1,8.2,2.4,3.07,56,Moderate
+RSU107290,Junior,Social Sciences,22,On campus,No,0,Daily,20.2,8.1,3.3,3.44,46,Moderate
+RSU107307,Junior,Social Sciences,20,Off campus,Yes,23,Rarely,12.9,7.6,1.2,2.94,53,Low
+RSU107324,Senior,Engineering,21,Off campus,Yes,22,Daily,19.7,7.8,6.7,3.49,51,Very low
+RSU107330,Junior,Social Sciences,21,Off campus,Yes,18,Never,13.0,6.0,3.6,3.09,41,High
+RSU107359,Senior,Arts & Humanities,23,On campus,Yes,13,Daily,26.6,6.6,2.4,3.79,47,Moderate
+RSU107369,First-year,Business,18,On campus,Yes,26,Monthly,6.0,5.8,4.7,2.21,36,High
+RSU107394,Junior,Social Sciences,20,Off campus,Yes,15,Never,7.2,7.2,6.4,2.79,34,High
+RSU107397,Sophomore,Engineering,19,On campus,No,0,Never,6.4,7.2,4.9,2.95,44,Moderate
+RSU107405,Senior,Business,22,Off campus,Yes,28,Monthly,8.6,6.4,6.0,2.35,53,Very low
+RSU107432,Sophomore,Arts & Humanities,19,On campus,Yes,23,Rarely,12.0,7.0,7.0,3.19,50,Moderate
+RSU107435,Junior,Engineering,20,On campus,Yes,17,Weekly,18.6,6.9,4.8,3.44,56,Low
+RSU107439,Junior,Engineering,28,On campus,No,0,Rarely,13.4,7.1,7.5,3.41,39,Moderate
+RSU107444,Sophomore,Natural Sciences,19,Off campus,Yes,22,Rarely,11.1,6.8,6.0,2.97,49,Moderate
+RSU107493,Sophomore,Engineering,20,Off campus,No,0,Never,12.3,8.3,6.0,2.97,48,Moderate
+RSU107504,First-year,Natural Sciences,18,Off campus,Yes,14,Weekly,14.7,7.2,2.2,3.59,52,Moderate
+RSU107525,First-year,Natural Sciences,20,On campus,Yes,12,Rarely,11.7,6.2,6.8,2.0,48,Low
+RSU107531,Senior,Arts & Humanities,23,Off campus,No,0,Weekly,23.0,7.0,3.1,3.72,44,Moderate
+RSU107539,First-year,Natural Sciences,19,On campus,Yes,23,Daily,21.3,6.6,5.8,3.45,48,High
+RSU107547,Senior,Arts & Humanities,21,Off campus,No,0,Monthly,17.0,5.8,6.2,2.74,43,Moderate
+RSU107560,Sophomore,Arts & Humanities,19,Off campus,Yes,21,Monthly,6.9,8.1,1.3,2.48,57,Very low
+RSU107567,First-year,Health Sciences,19,Off campus,Yes,18,Weekly,9.1,5.8,5.1,2.12,44,High
+RSU107569,Senior,Engineering,22,On campus,No,0,Monthly,17.2,6.5,7.0,2.53,28,High
+RSU107604,First-year,Health Sciences,20,On campus,No,0,Monthly,11.1,8.6,5.8,3.81,51,Low
+RSU107626,Junior,Natural Sciences,21,Off campus,No,0,Rarely,12.5,7.7,6.3,2.7,55,High
+RSU107629,Sophomore,Health Sciences,20,Off campus,No,0,Daily,21.1,7.0,3.7,3.32,46,Moderate
+RSU107637,First-year,Business,18,On campus,Yes,13,Weekly,12.3,6.3,5.0,2.61,50,Low
+RSU107668,Junior,Engineering,20,Off campus,No,0,Weekly,26.6,7.3,6.2,3.62,51,Moderate
+RSU107669,Junior,Natural Sciences,22,On campus,Yes,18,Never,7.3,6.8,2.5,2.63,65,Very low
+RSU107694,First-year,Business,19,Off campus,No,0,Weekly,15.5,8.0,1.2,2.66,66,Low
+RSU107707,Junior,Health Sciences,20,On campus,Yes,20,Daily,17.0,7.7,8.0,2.79,52,Moderate
+RSU107751,Sophomore,Arts & Humanities,20,Off campus,Yes,9,Monthly,8.0,6.4,4.4,3.22,42,High
+RSU107753,Sophomore,Health Sciences,19,Off campus,No,0,Rarely,16.8,7.2,0.9,3.12,48,Low
+RSU107764,Sophomore,Natural Sciences,19,Off campus,No,0,Weekly,22.4,8.0,0.7,4.0,64,Moderate
+RSU107770,Sophomore,Arts & Humanities,21,On campus,No,0,Weekly,20.8,8.5,3.9,3.62,45,Low
+RSU107785,First-year,Social Sciences,18,On campus,Yes,4,Never,15.5,6.4,6.2,2.71,39,Moderate
+RSU107792,Senior,Social Sciences,21,Off campus,Yes,9,Weekly,12.8,7.1,0.3,3.37,55,High
+RSU107837,Senior,Engineering,22,Off campus,Yes,13,Daily,21.0,6.4,3.3,2.64,56,Moderate
+RSU107844,Sophomore,Social Sciences,21,On campus,Yes,12,Rarely,8.3,6.3,2.6,2.56,47,High
+RSU107854,Sophomore,Arts & Humanities,21,On campus,Yes,22,Monthly,9.3,7.5,4.3,3.28,51,Moderate
+RSU107871,Sophomore,Engineering,19,On campus,No,0,Monthly,25.5,6.9,3.1,3.86,49,High
+RSU107879,First-year,Natural Sciences,29,Off campus,No,0,Rarely,11.2,8.4,4.0,2.06,44,High
+RSU107912,Sophomore,Engineering,20,On campus,No,0,Never,10.9,7.0,8.1,2.8,42,High
+RSU107914,Sophomore,Business,19,Off campus,No,0,Weekly,22.4,7.0,2.5,4.0,30,Very high
+RSU107935,Junior,Natural Sciences,20,Off campus,No,0,Rarely,13.9,6.5,5.1,2.76,51,Moderate
+RSU107946,First-year,Engineering,19,Off campus,Yes,21,Rarely,11.2,9.0,2.2,2.89,44,Very high
+RSU107992,First-year,Engineering,19,On campus,Yes,6,Weekly,15.1,7.4,5.8,2.48,58,High
+RSU108002,First-year,Health Sciences,18,On campus,Yes,13,Monthly,4.7,8.0,4.0,2.35,35,Moderate
+RSU108011,First-year,Business,23,On campus,No,0,Weekly,22.1,8.6,2.9,3.51,51,Low
+RSU108031,First-year,Engineering,20,On campus,No,0,Monthly,19.2,7.5,6.4,3.34,43,Low
+RSU108046,Junior,Natural Sciences,20,Off campus,No,0,Rarely,15.0,7.1,4.0,4.0,49,Moderate
+RSU108051,First-year,Social Sciences,20,On campus,Yes,20,Weekly,17.3,7.9,0.9,3.69,53,High
+RSU108062,Junior,Natural Sciences,22,Off campus,Yes,4,Rarely,7.5,8.2,4.8,3.24,38,Moderate
+RSU108071,Senior,Natural Sciences,22,On campus,Yes,21,Daily,22.1,6.6,3.9,3.46,40,High
+RSU108082,First-year,Business,18,On campus,Yes,20,Never,13.9,4.7,5.3,2.23,52,Moderate
+RSU108103,First-year,Natural Sciences,19,On campus,No,0,Rarely,13.3,5.8,3.9,2.41,48,Low
+RSU108105,Junior,Health Sciences,22,Off campus,Yes,16,Monthly,19.3,5.7,5.5,3.63,48,Moderate
+RSU108111,Senior,Natural Sciences,22,On campus,Yes,19,Weekly,17.5,8.5,4.2,3.08,46,Moderate
+RSU108129,First-year,Health Sciences,20,On campus,Yes,4,Weekly,19.4,5.3,9.2,2.6,46,Moderate
+RSU108155,First-year,Natural Sciences,18,On campus,Yes,18,Rarely,3.0,3.8,7.4,2.05,31,High
+RSU108170,Senior,Health Sciences,23,Off campus,Yes,13,Weekly,12.6,8.3,3.0,3.38,41,Moderate
+RSU108172,Sophomore,Business,19,On campus,No,0,Monthly,14.7,6.6,7.0,3.53,27,Moderate
+RSU108193,Senior,Engineering,23,Off campus,No,0,Daily,22.4,7.7,0.7,4.0,43,Low
+RSU108228,Sophomore,Natural Sciences,22,On campus,No,0,Rarely,7.5,7.1,3.8,2.61,44,Moderate
+RSU108236,Junior,Social Sciences,20,On campus,Yes,9,Rarely,17.3,7.7,6.9,3.44,49,Moderate
+RSU108237,Junior,Natural Sciences,22,Off campus,Yes,12,Weekly,14.7,8.4,4.5,2.87,41,Very high
+RSU108248,Sophomore,Natural Sciences,20,On campus,No,0,Rarely,13.5,7.4,3.2,4.0,62,Very low
+RSU108250,Sophomore,Social Sciences,19,On campus,No,0,Rarely,19.0,8.4,3.3,3.81,54,Moderate
+RSU108253,First-year,Social Sciences,19,On campus,No,0,Monthly,22.2,6.9,4.6,2.74,41,Moderate
+RSU108280,First-year,Natural Sciences,28,Off campus,No,0,Daily,25.2,7.0,7.2,3.07,38,High
+RSU108298,Sophomore,Social Sciences,19,On campus,Yes,15,Monthly,12.1,6.7,8.4,3.09,53,Low
+RSU108315,Junior,Business,20,Off campus,No,0,Weekly,22.6,4.2,6.6,3.19,50,High
+RSU108337,Senior,Arts & Humanities,22,On campus,Yes,13,Weekly,12.9,8.0,6.0,3.25,38,High
+RSU108338,Sophomore,Business,19,On campus,No,0,Never,5.8,7.0,5.3,2.87,32,High
+RSU108387,Sophomore,Engineering,33,On campus,No,0,Rarely,12.9,7.3,2.9,3.38,38,Moderate
+RSU108392,Junior,Engineering,20,Off campus,Yes,18,Monthly,27.5,7.1,5.9,4.0,29,High
+RSU108447,First-year,Engineering,18,On campus,No,0,Monthly,16.1,7.1,2.4,3.03,48,Moderate
+RSU108470,Sophomore,Business,20,On campus,No,0,Daily,19.8,7.0,4.2,3.35,54,High
+RSU108492,Sophomore,Health Sciences,19,On campus,No,0,Weekly,5.7,8.8,4.9,3.25,42,High
+RSU108507,Sophomore,Business,20,On campus,Yes,21,Weekly,6.6,5.9,3.8,2.02,48,Low
+RSU108528,Sophomore,Health Sciences,21,On campus,Yes,16,Monthly,0.7,7.4,2.3,2.4,51,Moderate
+RSU108535,Senior,Health Sciences,22,Off campus,No,0,Daily,18.5,8.0,4.8,3.83,52,Moderate
+RSU108552,Senior,Health Sciences,22,Off campus,Yes,15,Weekly,14.0,7.1,5.9,3.13,23,High
+RSU108578,Senior,Arts & Humanities,21,Off campus,No,0,Monthly,14.2,7.7,5.0,2.56,57,Moderate
+RSU108579,Senior,Arts & Humanities,21,Off campus,No,0,Weekly,19.2,6.7,6.8,3.11,39,Very high
+RSU108589,Senior,Engineering,21,Off campus,Yes,21,Daily,19.5,7.0,4.3,2.03,45,Moderate
+RSU108591,Senior,Business,21,On campus,Yes,31,Never,7.8,5.9,5.3,2.87,38,Low
+RSU108610,Senior,Engineering,21,Off campus,Yes,22,Never,12.3,6.6,6.8,2.74,33,Moderate
+RSU108613,Sophomore,Natural Sciences,19,Off campus,No,0,Monthly,19.8,7.1,6.2,3.15,64,Low
+RSU108619,Sophomore,Engineering,31,On campus,Yes,21,Rarely,11.0,6.3,6.3,2.67,50,High
+RSU108706,Sophomore,Social Sciences,20,On campus,Yes,23,Rarely,16.7,6.1,6.9,2.75,58,Moderate
+RSU108734,Sophomore,Natural Sciences,26,On campus,Yes,24,Daily,20.6,5.3,6.4,3.09,36,High
+RSU108780,Junior,Business,21,Off campus,Yes,25,Daily,5.0,8.0,3.0,3.07,53,High
+RSU108800,Sophomore,Arts & Humanities,19,On campus,Yes,4,Weekly,12.3,6.8,2.2,3.14,34,High
+RSU108877,Senior,Business,21,Off campus,No,0,Rarely,14.9,7.3,4.6,3.12,46,Low
+RSU108894,Junior,Health Sciences,21,On campus,No,0,Rarely,22.3,6.8,6.6,3.28,40,Very high
+RSU108910,Junior,Social Sciences,21,Off campus,No,0,Daily,32.9,6.5,7.2,3.83,44,High
+RSU108915,Junior,Social Sciences,23,Off campus,No,0,Never,7.9,6.9,4.8,2.91,38,Moderate
+RSU108918,Senior,Health Sciences,24,Off campus,Yes,11,Never,6.4,4.6,6.9,2.73,43,High
+RSU108927,First-year,Social Sciences,18,On campus,Yes,23,Weekly,13.1,6.6,4.8,3.19,41,Moderate
+RSU108930,Junior,Social Sciences,20,Off campus,Yes,22,Rarely,13.0,6.8,3.2,2.21,36,High
+RSU108955,Sophomore,Business,19,On campus,No,0,Rarely,19.2,6.6,5.9,2.96,45,Moderate
+RSU108961,Junior,Health Sciences,20,Off campus,No,0,Weekly,13.2,6.6,4.3,3.01,47,Moderate
+RSU108979,Sophomore,Health Sciences,30,On campus,Yes,29,Weekly,15.1,5.6,5.5,2.46,38,Moderate
+RSU108998,First-year,Business,18,On campus,Yes,15,Weekly,17.8,7.6,3.3,2.53,53,Low
+RSU108999,Senior,Natural Sciences,25,Off campus,Yes,16,Never,7.2,6.2,5.8,2.68,50,High
+RSU109001,Senior,Social Sciences,21,Off campus,No,0,Weekly,20.3,8.5,2.0,3.7,47,Moderate
+RSU109022,Junior,Social Sciences,21,Off campus,Yes,14,Weekly,18.0,7.6,3.9,3.2,41,Moderate
+RSU109027,First-year,Health Sciences,18,On campus,No,0,Weekly,19.1,7.8,3.9,2.9,53,Moderate
+RSU109063,Senior,Arts & Humanities,27,On campus,No,0,Weekly,11.9,6.3,6.4,2.52,45,High
+RSU109069,Senior,Social Sciences,22,Off campus,Yes,17,Monthly,11.2,7.2,7.1,2.79,29,Very high
+RSU109071,Sophomore,Health Sciences,20,On campus,No,0,Never,3.2,7.7,4.0,2.33,46,High
+RSU109077,First-year,Business,18,On campus,No,0,Weekly,13.7,6.3,2.9,4.0,53,Moderate
+RSU109084,Sophomore,Engineering,27,Off campus,No,0,Weekly,18.0,6.5,5.8,3.06,42,Very high
+RSU109100,Sophomore,Natural Sciences,19,On campus,No,0,Monthly,17.2,7.7,8.1,2.29,41,Moderate
+RSU109123,Junior,Natural Sciences,20,Off campus,No,0,Daily,26.2,6.8,3.1,3.92,55,Moderate
+RSU109146,Sophomore,Business,19,Off campus,Yes,10,Never,8.8,8.4,3.3,3.29,50,Moderate
+RSU109148,Senior,Arts & Humanities,21,On campus,No,0,Weekly,20.2,9.3,2.7,3.01,52,Moderate
+RSU109158,Senior,Engineering,21,Off campus,Yes,21,Monthly,17.0,5.7,3.7,2.94,47,Moderate
+RSU109165,Junior,Engineering,20,Off campus,Yes,18,Daily,21.2,6.7,2.0,3.83,41,Moderate
+RSU109166,Senior,Engineering,21,On campus,Yes,11,Weekly,16.6,7.7,5.4,2.98,49,Moderate
+RSU109177,Junior,Health Sciences,22,Off campus,Yes,13,Monthly,10.9,7.9,4.8,3.34,48,High
+RSU109234,Junior,Arts & Humanities,20,Off campus,No,0,Daily,20.4,8.7,3.0,3.85,45,High
+RSU109241,First-year,Natural Sciences,18,Off campus,No,0,Daily,22.9,7.1,3.9,3.9,45,Moderate
+RSU109245,Senior,Arts & Humanities,23,Off campus,No,0,Never,3.6,7.0,7.1,2.38,41,Moderate
+RSU109252,Junior,Social Sciences,20,Off campus,Yes,15,Weekly,14.8,5.3,6.3,2.88,57,Low
+RSU109287,Senior,Arts & Humanities,21,Off campus,Yes,13,Weekly,13.4,6.5,3.4,2.99,42,Moderate
+RSU109301,First-year,Business,18,On campus,No,0,Never,9.8,6.7,4.7,2.59,44,Moderate
+RSU109321,Senior,Health Sciences,21,On campus,Yes,24,Weekly,20.3,4.7,5.5,2.84,44,High
+RSU109329,First-year,Health Sciences,20,On campus,No,0,Never,9.5,7.3,6.2,2.74,31,High
+RSU109336,Sophomore,Health Sciences,19,Off campus,No,0,Never,5.7,7.7,2.3,2.35,29,High
+RSU109338,Sophomore,Health Sciences,19,On campus,Yes,4,Weekly,13.3,6.6,4.7,2.54,51,Moderate
+RSU109344,Senior,Social Sciences,21,Off campus,No,0,Daily,24.2,7.3,3.0,3.68,49,Low
+RSU109393,Senior,Health Sciences,22,On campus,Yes,17,Daily,20.8,7.5,6.7,3.09,57,Moderate
+RSU109400,First-year,Business,19,On campus,No,0,Weekly,13.2,9.2,2.6,3.6,53,Low
+RSU109418,Senior,Arts & Humanities,22,Off campus,Yes,17,Rarely,9.5,7.0,2.8,2.51,50,Moderate
+RSU109427,Senior,Business,21,On campus,Yes,20,Weekly,15.7,8.1,3.1,3.04,45,Low
+RSU109448,Junior,Social Sciences,20,Off campus,Yes,16,Weekly,19.6,7.1,6.0,3.29,45,High
+RSU109453,First-year,Health Sciences,18,On campus,Yes,14,Monthly,13.1,7.0,2.9,3.46,42,High
+RSU109457,Senior,Social Sciences,22,Off campus,No,0,Monthly,14.2,8.8,0.8,3.32,58,Moderate
+RSU109472,Junior,Arts & Humanities,23,Off campus,No,0,Daily,6.8,7.6,0.9,2.74,42,High
+RSU109484,Junior,Social Sciences,21,Off campus,No,0,Monthly,15.8,7.2,5.4,2.98,49,Very high
+RSU109489,Junior,Natural Sciences,20,Off campus,Yes,17,Never,14.7,6.1,6.4,2.91,49,Moderate
+RSU109492,First-year,Business,19,On campus,No,0,Never,7.9,6.9,9.4,2.21,35,High
+RSU109505,Junior,Health Sciences,22,Off campus,Yes,16,Rarely,11.6,7.9,5.9,2.75,55,Very low
+RSU109509,Sophomore,Engineering,19,On campus,Yes,16,Weekly,21.8,6.0,3.1,3.35,70,Low
+RSU109522,Junior,Social Sciences,20,Off campus,Yes,10,Weekly,16.3,7.6,1.4,3.24,47,Moderate
+RSU109571,Sophomore,Social Sciences,19,On campus,Yes,25,Never,9.3,6.0,7.7,1.41,32,Moderate
+RSU109576,Junior,Business,21,On campus,No,0,Weekly,10.7,7.3,5.1,3.0,58,Moderate
+RSU109577,First-year,Business,19,On campus,No,0,Rarely,11.6,5.8,3.9,2.81,65,Very low
+RSU109586,Junior,Health Sciences,26,Off campus,No,0,Never,5.2,7.5,9.7,2.57,45,High
+RSU109590,Junior,Arts & Humanities,21,On campus,Yes,8,Monthly,21.2,7.7,4.4,4.0,60,Low
+RSU109595,Sophomore,Natural Sciences,20,On campus,No,0,Monthly,19.1,8.4,5.2,3.6,59,Moderate
+RSU109613,Sophomore,Social Sciences,19,Off campus,Yes,21,Rarely,9.1,6.1,3.6,2.82,40,High
+RSU109639,First-year,Business,25,Off campus,No,0,Rarely,18.3,7.7,5.3,3.46,52,Moderate
+RSU109662,First-year,Engineering,18,Off campus,No,0,Rarely,17.6,6.4,5.2,3.34,42,Moderate
+RSU109676,First-year,Natural Sciences,19,On campus,No,0,Never,7.0,6.7,5.4,2.8,33,High
+RSU109679,Senior,Business,21,Off campus,No,0,Daily,20.4,6.3,4.0,2.98,39,High
+RSU109697,Sophomore,Business,19,On campus,Yes,10,Monthly,15.9,7.6,3.8,2.72,41,High
+RSU109703,Sophomore,Health Sciences,19,Off campus,No,0,Weekly,18.9,6.2,3.9,3.31,45,Moderate
+RSU109718,Sophomore,Natural Sciences,20,Off campus,No,0,Daily,19.2,8.0,0.4,3.26,59,Moderate
+RSU109720,Sophomore,Natural Sciences,20,On campus,Yes,4,Rarely,12.3,8.7,6.0,2.66,64,High
+RSU109790,Junior,Natural Sciences,21,Off campus,Yes,24,Weekly,20.2,6.3,3.5,2.71,32,Low
+RSU109795,Senior,Social Sciences,23,Off campus,No,0,Monthly,19.5,7.7,4.7,3.56,51,High
+RSU109848,First-year,Social Sciences,19,On campus,No,0,Monthly,11.4,6.7,4.7,2.49,47,Moderate
+RSU109854,Sophomore,Natural Sciences,19,On campus,No,0,Weekly,13.8,8.0,3.2,3.3,58,Low
+RSU109857,Sophomore,Business,19,On campus,Yes,18,Weekly,12.8,7.7,4.1,3.26,54,Low
+RSU109881,Junior,Business,20,Off campus,No,0,Daily,22.2,6.0,5.6,3.02,58,Low
+RSU109884,Junior,Natural Sciences,21,Off campus,Yes,31,Monthly,8.3,5.5,5.0,2.35,29,Moderate
+RSU109901,Junior,Social Sciences,22,Off campus,Yes,15,Rarely,12.2,6.5,6.4,2.98,45,Moderate
+RSU109918,Junior,Engineering,21,On campus,No,0,Monthly,19.0,8.3,6.1,3.67,58,Low
+RSU109924,First-year,Business,19,On campus,Yes,21,Monthly,7.9,5.4,3.6,1.78,49,High
+RSU109925,First-year,Engineering,20,On campus,Yes,16,Weekly,11.3,8.0,4.1,2.68,39,Moderate
+RSU109940,First-year,Arts & Humanities,18,Off campus,Yes,16,Rarely,10.4,8.2,5.5,3.49,46,High
+RSU109942,Sophomore,Social Sciences,19,On campus,No,0,Monthly,10.4,6.8,6.0,2.87,42,Moderate
+RSU109955,Sophomore,Engineering,32,On campus,Yes,13,Monthly,15.2,8.1,4.1,3.66,41,Moderate
+RSU109964,Sophomore,Social Sciences,19,On campus,Yes,23,Daily,14.5,7.8,4.5,3.33,47,Low
+RSU109974,Junior,Arts & Humanities,21,On campus,Yes,14,Weekly,20.1,5.4,5.7,3.32,37,High
+RSU109979,Junior,Social Sciences,20,Off campus,No,0,Rarely,7.0,7.1,4.3,2.96,48,High
+RSU110041,First-year,Business,19,On campus,Yes,14,Monthly,14.7,6.5,5.0,3.51,44,Low
+RSU110059,First-year,Engineering,18,On campus,Yes,21,Daily,27.1,7.0,1.6,3.92,38,High
+RSU110072,First-year,Business,18,Off campus,No,0,Weekly,19.1,8.1,5.7,3.26,49,Low
+RSU110081,Senior,Arts & Humanities,21,On campus,Yes,20,Weekly,16.3,10.2,4.6,3.74,58,Low
+RSU110106,First-year,Natural Sciences,21,On campus,No,0,Rarely,4.1,5.8,3.8,2.92,53,Low
+RSU110122,Junior,Business,21,Off campus,No,0,Monthly,10.8,6.7,7.1,2.83,38,Moderate
+RSU110132,Senior,Natural Sciences,22,Off campus,No,0,Weekly,19.4,8.9,1.1,3.99,45,Low
+RSU110141,First-year,Social Sciences,18,Off campus,Yes,12,Rarely,9.1,6.2,5.7,3.54,40,Very high
+RSU110142,Sophomore,Arts & Humanities,25,On campus,Yes,18,Weekly,17.2,7.9,3.1,3.99,54,Moderate
+RSU110143,Senior,Business,21,Off campus,Yes,25,Weekly,13.9,6.4,3.4,3.21,36,Moderate
+RSU110157,Senior,Engineering,21,Off campus,Yes,4,Daily,27.1,7.9,5.1,3.92,58,High
+RSU110165,Senior,Arts & Humanities,22,Off campus,Yes,20,Weekly,15.2,5.2,7.4,2.86,36,High
+RSU110170,Sophomore,Engineering,20,Off campus,Yes,26,Never,6.8,6.4,9.5,2.24,20,Very high
+RSU110176,Junior,Social Sciences,20,Off campus,Yes,8,Weekly,10.7,6.0,6.2,2.85,33,Moderate
+RSU110179,First-year,Engineering,19,Off campus,No,0,Never,11.7,6.7,5.0,2.37,61,Low
+RSU110190,Sophomore,Engineering,20,On campus,No,0,Monthly,14.2,6.6,4.5,2.47,49,Moderate
+RSU110206,Senior,Business,22,Off campus,No,0,Monthly,11.4,7.8,3.5,3.67,49,Moderate
+RSU110210,Sophomore,Social Sciences,20,On campus,No,0,Weekly,21.0,7.6,4.5,3.54,45,Low
+RSU110219,Senior,Social Sciences,21,Off campus,Yes,16,Weekly,10.8,6.0,5.4,2.84,48,Moderate
+RSU110227,Junior,Natural Sciences,20,On campus,Yes,6,Weekly,12.7,8.0,3.0,2.84,52,High
+RSU110238,Sophomore,Engineering,19,Off campus,Yes,13,Monthly,17.5,7.0,7.4,2.87,56,Low
+RSU110248,First-year,Social Sciences,19,On campus,No,0,Weekly,6.8,6.1,7.8,2.17,42,Moderate
+RSU110253,First-year,Engineering,18,Off campus,No,0,Rarely,13.6,6.6,5.2,3.25,47,Moderate
+RSU110262,Sophomore,Arts & Humanities,19,Off campus,No,0,Never,12.8,9.2,5.4,3.4,53,Moderate
+RSU110301,Senior,Natural Sciences,22,On campus,Yes,18,Never,9.7,7.0,6.2,3.31,48,Moderate
+RSU110302,Junior,Health Sciences,20,On campus,Yes,13,Monthly,8.9,5.5,3.5,3.03,45,Moderate
+RSU110308,Sophomore,Social Sciences,20,Off campus,No,0,Rarely,8.0,7.6,3.9,3.06,42,Low
+RSU110326,Junior,Social Sciences,21,Off campus,Yes,18,Daily,21.9,6.0,7.4,3.76,40,Moderate
+RSU110343,First-year,Business,19,Off campus,No,0,Weekly,17.6,6.8,5.6,3.45,48,High
+RSU110356,First-year,Business,18,On campus,Yes,4,Monthly,20.5,7.7,7.3,3.54,34,Low
+RSU110378,First-year,Social Sciences,18,On campus,No,0,Weekly,16.9,8.6,6.7,2.8,62,Very low
+RSU110387,Sophomore,Business,19,Off campus,No,0,Weekly,16.6,7.3,3.9,3.9,50,Moderate
+RSU110401,Junior,Arts & Humanities,26,Off campus,No,0,Monthly,13.9,7.4,3.7,2.59,34,Moderate
+RSU110434,Sophomore,Social Sciences,19,Off campus,No,0,Monthly,9.5,7.4,7.1,3.08,45,Moderate
+RSU110461,Senior,Health Sciences,21,Off campus,Yes,11,Rarely,5.7,6.5,6.5,2.34,36,High
+RSU110469,Senior,Arts & Humanities,21,On campus,Yes,13,Weekly,11.8,7.7,5.2,3.02,39,Low
+RSU110507,First-year,Arts & Humanities,18,Off campus,Yes,22,Monthly,5.4,6.7,4.3,3.08,38,High
+RSU110529,First-year,Engineering,30,Off campus,Yes,21,Never,3.6,6.0,6.5,2.32,33,Very high
+RSU110553,First-year,Natural Sciences,18,On campus,Yes,30,Monthly,11.0,5.6,3.5,2.88,48,High
+RSU110587,Senior,Health Sciences,21,On campus,Yes,19,Weekly,4.9,6.5,7.1,2.57,54,Moderate
+RSU110594,First-year,Engineering,27,On campus,Yes,24,Weekly,19.8,7.8,1.1,3.15,40,High
+RSU110599,Sophomore,Social Sciences,20,On campus,Yes,20,Never,3.3,4.6,6.3,1.96,36,High
+RSU110607,Junior,Engineering,36,Off campus,No,0,Never,19.1,7.2,5.9,3.58,42,Moderate
+RSU110610,Senior,Natural Sciences,22,On campus,Yes,8,Monthly,12.2,7.8,3.2,2.85,54,Moderate
+RSU110661,First-year,Social Sciences,19,On campus,Yes,13,Monthly,16.0,6.4,4.7,3.05,43,Moderate
+RSU110674,Senior,Natural Sciences,21,On campus,No,0,Monthly,12.4,7.2,4.2,2.96,64,Very low
+RSU110675,Sophomore,Social Sciences,19,On campus,Yes,15,Weekly,9.8,8.6,3.7,2.0,53,Low
+RSU110676,Junior,Social Sciences,20,On campus,No,0,Rarely,9.9,7.8,4.5,1.75,55,High
+RSU110709,Senior,Business,21,On campus,Yes,15,Daily,12.3,5.5,4.6,2.73,49,Very high
+RSU110775,Senior,Engineering,22,Off campus,Yes,23,Daily,24.9,7.4,4.1,3.13,49,Moderate
+RSU110830,Junior,Health Sciences,29,Off campus,No,0,Daily,23.5,10.5,1.1,3.86,43,High
+RSU110832,Junior,Business,21,Off campus,Yes,18,Monthly,11.6,7.5,5.6,2.44,57,Moderate
+RSU110841,Senior,Social Sciences,31,Off campus,No,0,Weekly,20.3,6.5,4.0,3.67,58,Low
+RSU110856,First-year,Health Sciences,18,On campus,Yes,22,Never,9.9,5.9,7.2,2.54,35,High
+RSU110880,First-year,Engineering,18,Off campus,No,0,Daily,17.4,7.6,6.3,3.19,56,High
+RSU110890,First-year,Social Sciences,18,Off campus,No,0,Weekly,10.5,6.5,3.9,2.85,53,Moderate
+RSU110908,Junior,Social Sciences,20,Off campus,No,0,Monthly,8.4,5.1,6.9,2.89,32,High
+RSU110940,Junior,Health Sciences,20,Off campus,No,0,Monthly,8.7,7.8,1.4,3.24,48,Moderate
+RSU110942,Junior,Natural Sciences,22,Off campus,Yes,14,Monthly,15.1,7.7,6.3,2.64,39,Moderate
+RSU110945,Sophomore,Business,19,Off campus,No,0,Rarely,8.8,6.9,5.3,3.52,40,Moderate
+RSU110978,First-year,Business,18,On campus,Yes,19,Monthly,17.5,6.1,6.9,3.32,55,Low
+RSU110985,Senior,Social Sciences,22,Off campus,Yes,10,Weekly,16.5,5.9,2.6,2.82,37,High
+RSU110988,First-year,Social Sciences,18,Off campus,No,0,Monthly,14.6,7.0,6.0,2.96,52,High
+RSU111023,First-year,Business,19,On campus,Yes,20,Rarely,10.0,6.9,4.8,2.54,41,Moderate
+RSU111037,Sophomore,Business,19,On campus,No,0,Rarely,15.6,8.2,6.2,2.79,46,Moderate
+RSU111047,Senior,Social Sciences,22,On campus,Yes,18,Monthly,13.1,5.7,5.2,2.75,39,High
+RSU111052,Sophomore,Business,19,On campus,No,0,Rarely,18.2,7.2,2.7,4.0,62,Moderate
+RSU111058,Sophomore,Business,20,Off campus,No,0,Never,10.2,7.9,3.4,3.02,49,Low
+RSU111059,Sophomore,Engineering,19,On campus,Yes,14,Rarely,13.8,7.5,6.2,2.74,38,High
+RSU111073,Senior,Business,21,Off campus,No,0,Monthly,20.6,9.0,1.8,4.0,58,Moderate
+RSU111125,Sophomore,Social Sciences,19,On campus,No,0,Weekly,15.7,5.6,5.7,3.39,41,Moderate
+RSU111128,First-year,Health Sciences,19,Off campus,Yes,4,Daily,17.3,6.9,3.1,3.5,49,Moderate
+RSU111132,Senior,Health Sciences,21,On campus,No,0,Rarely,11.2,6.8,8.6,2.84,51,Low
+RSU111142,First-year,Engineering,20,On campus,No,0,Rarely,11.0,7.5,3.7,2.61,51,High
+RSU111143,First-year,Business,19,On campus,No,0,Rarely,5.0,8.4,5.7,3.42,51,Moderate
+RSU111164,Junior,Social Sciences,22,On campus,Yes,11,Rarely,8.7,6.5,3.5,3.58,63,Low
+RSU111166,Senior,Engineering,25,Off campus,Yes,15,Monthly,12.9,7.6,3.0,3.5,51,Moderate
+RSU111177,First-year,Social Sciences,18,On campus,No,0,Weekly,17.6,6.8,3.3,3.92,45,Low
+RSU111184,First-year,Health Sciences,19,Off campus,Yes,13,Weekly,21.6,5.2,6.7,2.44,27,Very high
+RSU111204,Junior,Social Sciences,21,Off campus,Yes,9,Never,9.1,7.7,4.1,2.27,48,Low
+RSU111209,First-year,Engineering,24,On campus,Yes,11,Daily,16.9,6.8,7.1,2.93,40,High
+RSU111240,Junior,Health Sciences,20,On campus,No,0,Rarely,8.1,6.7,5.2,3.05,43,Moderate
+RSU111243,First-year,Business,18,On campus,No,0,Weekly,15.9,6.3,5.1,2.32,49,Moderate
+RSU111245,Sophomore,Business,19,Off campus,No,0,Weekly,19.1,6.5,5.5,3.11,50,Moderate
+RSU111271,Sophomore,Natural Sciences,19,Off campus,Yes,17,Weekly,11.5,8.4,1.2,3.27,57,Very low
+RSU111278,Junior,Business,26,Off campus,Yes,4,Rarely,11.8,7.0,1.7,2.23,41,Moderate
+RSU111308,Junior,Health Sciences,20,Off campus,Yes,18,Rarely,11.5,5.6,6.1,2.0,31,Moderate
+RSU111334,Junior,Business,21,Off campus,No,0,Weekly,9.7,8.0,1.1,3.8,46,Moderate
+RSU111378,First-year,Natural Sciences,18,On campus,Yes,21,Rarely,11.3,8.3,3.1,3.05,40,Moderate
+RSU111388,Sophomore,Arts & Humanities,19,On campus,No,0,Weekly,17.1,6.9,4.8,2.41,57,Moderate
+RSU111391,Junior,Social Sciences,20,Off campus,No,0,Weekly,16.3,6.7,5.6,2.78,41,Very high
+RSU111401,Sophomore,Business,19,Off campus,Yes,9,Monthly,7.8,7.2,3.7,3.11,42,Low
+RSU111454,Junior,Social Sciences,20,On campus,No,0,Rarely,11.3,6.0,5.2,2.89,39,Moderate
+RSU111489,Sophomore,Engineering,21,On campus,Yes,8,Rarely,7.7,6.8,6.5,2.42,43,Moderate
+RSU111497,Sophomore,Health Sciences,20,On campus,Yes,14,Never,13.2,7.7,6.7,3.21,47,Moderate
+RSU111498,Junior,Business,21,Off campus,Yes,18,Monthly,6.3,7.2,5.1,2.98,46,Moderate
+RSU111499,First-year,Natural Sciences,19,On campus,No,0,Weekly,17.5,7.4,5.5,3.26,41,High
+RSU111503,Junior,Social Sciences,20,Off campus,Yes,22,Weekly,17.9,7.2,5.6,2.81,53,Moderate
+RSU111507,Junior,Natural Sciences,20,Off campus,Yes,20,Daily,16.5,8.8,2.8,3.05,38,Moderate
+RSU111518,Junior,Business,21,Off campus,Yes,20,Monthly,15.1,6.6,6.0,1.95,44,Low
+RSU111544,Sophomore,Engineering,20,On campus,Yes,22,Rarely,7.9,7.5,5.0,2.48,37,Moderate
+RSU111556,Sophomore,Engineering,19,Off campus,Yes,14,Rarely,13.9,7.1,7.0,3.0,41,High
+RSU111557,Sophomore,Arts & Humanities,19,Off campus,No,0,Weekly,16.5,9.2,6.5,3.5,70,Low
+RSU111567,Sophomore,Business,21,On campus,No,0,Monthly,13.6,6.6,6.6,3.29,31,High
+RSU111568,First-year,Health Sciences,18,On campus,No,0,Weekly,27.3,7.4,5.6,3.16,48,Moderate
+RSU111609,First-year,Social Sciences,19,Off campus,Yes,13,Rarely,12.4,6.6,4.7,2.41,46,Low
+RSU111610,First-year,Natural Sciences,18,On campus,No,0,Weekly,16.2,5.1,3.6,2.4,54,Moderate
+RSU111645,Senior,Business,22,Off campus,Yes,20,Weekly,13.6,6.8,6.4,3.36,44,High
+RSU111648,Junior,Arts & Humanities,22,Off campus,Yes,24,Monthly,11.2,8.0,3.2,3.62,41,Low
+RSU111658,First-year,Social Sciences,28,On campus,No,0,Rarely,15.6,8.1,7.3,2.76,49,High
+RSU111700,Sophomore,Health Sciences,19,On campus,Yes,19,Rarely,13.8,6.3,6.1,2.65,46,High
+RSU111703,First-year,Business,18,On campus,Yes,21,Weekly,17.2,6.8,3.5,3.08,49,Moderate
+RSU111714,Junior,Social Sciences,21,On campus,No,0,Daily,18.5,6.4,5.8,2.96,46,Moderate
+RSU111728,Senior,Engineering,22,Off campus,Yes,9,Weekly,25.5,7.1,3.7,3.41,53,Moderate
+RSU111740,First-year,Health Sciences,18,On campus,No,0,Never,16.8,8.4,5.5,3.7,59,Moderate
+RSU111751,First-year,Social Sciences,18,On campus,No,0,Weekly,13.2,7.9,1.1,2.62,69,Moderate
+RSU111757,Sophomore,Health Sciences,20,On campus,No,0,Rarely,9.5,6.9,1.2,2.98,42,Very high
+RSU111778,First-year,Social Sciences,18,On campus,No,0,Monthly,6.7,7.5,3.7,2.34,37,Moderate
+RSU111797,Sophomore,Business,19,On campus,No,0,Weekly,12.8,6.9,5.7,3.09,49,Very low
+RSU111799,Senior,Health Sciences,21,Off campus,Yes,21,Rarely,1.1,6.5,5.0,2.31,41,High
+RSU111824,Sophomore,Arts & Humanities,20,On campus,Yes,24,Never,7.6,6.9,2.6,2.82,56,Low
+RSU111843,Sophomore,Health Sciences,20,Off campus,No,0,Rarely,11.0,5.7,5.3,3.01,32,Very high
+RSU111859,Sophomore,Arts & Humanities,19,Off campus,Yes,17,Rarely,6.0,6.1,4.7,2.4,60,Low
+RSU111866,Sophomore,Arts & Humanities,21,Off campus,Yes,15,Weekly,20.1,5.7,5.1,3.0,32,High
+RSU111872,Senior,Business,22,Off campus,Yes,16,Weekly,15.3,7.5,1.6,3.19,50,Low
+RSU111886,First-year,Arts & Humanities,19,Off campus,No,0,Never,7.4,7.3,8.0,2.99,46,Low
+RSU111896,Senior,Health Sciences,21,Off campus,Yes,22,Monthly,11.0,5.9,4.3,2.76,46,Moderate
+RSU111904,First-year,Business,20,On campus,No,0,Monthly,18.8,7.4,4.1,2.7,52,High
+RSU111922,Sophomore,Health Sciences,19,On campus,Yes,4,Monthly,11.1,6.4,6.7,2.51,56,Moderate
+RSU111923,First-year,Natural Sciences,18,On campus,Yes,16,Rarely,6.6,7.5,5.1,2.22,40,Very low
+RSU111932,First-year,Natural Sciences,18,On campus,No,0,Daily,18.6,6.7,5.6,3.1,36,High
+RSU111947,First-year,Engineering,30,On campus,Yes,12,Weekly,13.1,8.6,4.8,3.02,49,High
+RSU111953,Junior,Natural Sciences,20,On campus,No,0,Daily,15.9,8.5,3.9,3.23,54,High
+RSU111959,Sophomore,Engineering,28,On campus,No,0,Rarely,11.3,6.5,5.7,3.43,43,High
+RSU111999,Senior,Arts & Humanities,21,Off campus,Yes,15,Daily,13.1,6.3,4.9,2.62,42,Moderate
+RSU112003,Junior,Arts & Humanities,20,Off campus,No,0,Rarely,15.8,7.3,4.2,3.22,37,Low
+RSU112032,Junior,Business,33,Off campus,Yes,9,Daily,17.3,8.2,2.9,3.15,50,Low
+RSU112045,Sophomore,Social Sciences,19,On campus,Yes,18,Rarely,3.8,6.8,3.6,2.63,45,Low
+RSU112103,Junior,Natural Sciences,21,Off campus,Yes,14,Never,6.2,6.5,3.7,3.24,42,Low
+RSU112112,Senior,Health Sciences,22,Off campus,Yes,19,Daily,22.1,8.3,4.8,3.99,37,Moderate
+RSU112130,Sophomore,Health Sciences,21,On campus,No,0,Weekly,14.4,7.5,9.5,3.21,55,Moderate
+RSU112137,First-year,Natural Sciences,19,On campus,Yes,17,Monthly,6.1,6.6,5.0,2.26,34,Moderate
+RSU112148,Senior,Social Sciences,21,Off campus,No,0,Rarely,17.2,6.3,7.3,3.61,35,Moderate
+RSU112166,Senior,Arts & Humanities,22,Off campus,Yes,12,Weekly,17.5,6.5,7.9,3.06,26,Very high
+RSU112171,Sophomore,Natural Sciences,20,On campus,No,0,Daily,24.0,8.1,1.9,3.7,61,Moderate
+RSU112175,Junior,Social Sciences,22,Off campus,Yes,13,Weekly,10.5,6.3,3.4,2.85,52,Low
+RSU112178,Senior,Natural Sciences,21,On campus,No,0,Weekly,25.2,6.2,3.3,3.03,37,Very high
+RSU112195,Senior,Natural Sciences,22,Off campus,Yes,18,Never,14.1,5.5,6.9,2.68,55,Low
+RSU112196,First-year,Engineering,19,On campus,Yes,8,Rarely,15.0,8.1,7.5,2.41,56,Moderate
+RSU112208,First-year,Social Sciences,18,Off campus,No,0,Daily,19.8,6.4,3.1,3.3,55,Moderate
+RSU112217,Senior,Arts & Humanities,22,Off campus,Yes,15,Weekly,13.0,7.8,3.2,3.03,35,Moderate
+RSU112233,Junior,Natural Sciences,21,On campus,No,0,Rarely,18.7,8.3,2.1,3.59,53,Very high
+RSU112237,Junior,Natural Sciences,20,Off campus,Yes,33,Rarely,12.4,5.4,4.2,2.64,43,High
+RSU112238,First-year,Natural Sciences,19,On campus,No,0,Never,9.9,8.8,5.4,3.65,44,High
+RSU112239,Senior,Engineering,21,Off campus,Yes,17,Daily,27.2,7.7,4.2,3.92,50,High
+RSU112248,First-year,Engineering,18,Off campus,Yes,11,Weekly,16.9,6.5,5.1,2.91,44,Moderate
+RSU112250,First-year,Health Sciences,19,On campus,No,0,Rarely,11.1,7.3,5.8,3.2,46,Moderate
+RSU112262,Sophomore,Business,19,On campus,Yes,6,Rarely,9.3,7.1,4.2,2.41,54,High
+RSU112300,First-year,Engineering,18,On campus,Yes,15,Weekly,12.9,7.0,2.1,3.35,47,Moderate
+RSU112305,First-year,Business,18,On campus,No,0,Daily,19.2,6.5,2.7,3.26,49,High
+RSU112320,Sophomore,Natural Sciences,19,Off campus,Yes,13,Daily,17.1,6.1,3.3,2.86,40,Very high
+RSU112346,Junior,Business,21,On campus,Yes,19,Rarely,15.9,8.0,3.7,3.16,54,Low
+RSU112364,Sophomore,Health Sciences,19,On campus,Yes,11,Monthly,17.1,8.0,4.5,2.65,48,High
+RSU112369,Junior,Health Sciences,20,Off campus,Yes,8,Weekly,13.7,7.7,4.4,3.42,34,High
+RSU112376,Sophomore,Social Sciences,20,On campus,Yes,14,Monthly,14.2,5.8,3.7,3.0,35,Moderate
+RSU112404,First-year,Natural Sciences,18,Off campus,Yes,16,Monthly,14.2,7.1,6.5,2.77,46,Moderate
+RSU112423,First-year,Business,18,On campus,No,0,Daily,23.3,7.9,2.4,4.0,58,High
+RSU112474,Junior,Arts & Humanities,21,On campus,No,0,Weekly,15.3,8.9,4.2,3.31,53,Low
+RSU112491,Junior,Business,20,Off campus,No,0,Monthly,11.3,7.0,2.7,3.28,55,Moderate
+RSU112515,First-year,Health Sciences,18,Off campus,No,0,Monthly,16.2,7.9,2.9,2.93,51,Low
+RSU112530,Junior,Engineering,21,On campus,Yes,10,Monthly,20.6,7.9,3.6,3.56,43,Very high
+RSU112600,Senior,Engineering,23,On campus,No,0,Weekly,20.2,8.0,4.9,3.79,55,Low
+RSU112602,Senior,Health Sciences,21,On campus,Yes,9,Daily,26.4,8.0,5.3,3.94,41,High
+RSU112608,First-year,Social Sciences,18,Off campus,Yes,11,Daily,18.8,8.0,0.7,3.44,44,Moderate
+RSU112646,Sophomore,Health Sciences,19,On campus,Yes,12,Never,8.9,6.8,5.7,3.06,49,Moderate
+RSU112654,Junior,Engineering,21,Off campus,Yes,21,Monthly,18.0,8.8,2.4,3.48,65,Low
+RSU112699,Senior,Arts & Humanities,21,Off campus,No,0,Weekly,12.8,7.1,5.1,2.8,50,Moderate
+RSU112712,Sophomore,Social Sciences,21,On campus,No,0,Never,11.6,6.1,4.9,3.17,38,Moderate
+RSU112721,First-year,Health Sciences,19,On campus,Yes,17,Monthly,8.3,7.2,2.7,2.74,57,Very low
+RSU112729,Senior,Social Sciences,21,Off campus,Yes,18,Weekly,10.5,7.8,4.0,3.41,48,High
+RSU112763,Senior,Business,21,On campus,No,0,Weekly,22.6,5.9,5.5,3.63,30,High
+RSU112786,Junior,Social Sciences,21,Off campus,Yes,15,Monthly,10.1,6.3,4.9,3.02,46,Low
+RSU112858,Junior,Health Sciences,21,Off campus,No,0,Rarely,12.2,9.1,2.6,3.34,41,High
+RSU112859,Sophomore,Health Sciences,19,On campus,No,0,Daily,22.5,8.6,2.8,3.88,56,Low
+RSU112908,First-year,Business,18,On campus,No,0,Rarely,8.3,7.6,6.1,2.22,29,High
+RSU112919,Senior,Natural Sciences,28,Off campus,Yes,4,Weekly,21.7,7.2,2.4,4.0,57,Low
+RSU112921,Senior,Health Sciences,21,Off campus,Yes,11,Daily,12.7,7.2,2.7,3.13,45,Moderate
+RSU112970,Senior,Natural Sciences,22,Off campus,No,0,Weekly,21.3,7.7,2.3,3.81,44,High
+RSU113002,Sophomore,Engineering,20,On campus,Yes,23,Weekly,17.7,7.3,4.3,3.21,55,Moderate
+RSU113014,Senior,Social Sciences,21,Off campus,No,0,Daily,12.0,9.0,2.5,3.91,53,Low
+RSU113035,First-year,Business,20,On campus,No,0,Monthly,13.0,6.6,2.7,3.15,66,Low
+RSU113037,Senior,Engineering,22,Off campus,No,0,Daily,22.5,8.9,5.1,3.18,43,High
+RSU113051,Junior,Business,21,On campus,Yes,14,Rarely,16.7,7.4,5.4,3.87,41,High
+RSU113057,Junior,Natural Sciences,20,Off campus,No,0,Rarely,7.0,9.7,3.5,2.92,61,Moderate
+RSU113079,First-year,Arts & Humanities,18,Off campus,No,0,Rarely,12.1,7.9,4.1,3.01,61,Moderate
+RSU113100,Sophomore,Health Sciences,19,On campus,No,0,Weekly,8.1,6.5,3.5,2.69,49,Low
+RSU113102,Sophomore,Natural Sciences,20,On campus,Yes,7,Rarely,16.1,7.1,1.6,2.72,50,High
+RSU113117,Senior,Social Sciences,22,Off campus,Yes,29,Weekly,12.6,4.4,4.4,2.3,29,Moderate
+RSU113118,Sophomore,Natural Sciences,19,On campus,No,0,Monthly,7.6,7.1,5.5,3.3,47,High
+RSU113122,Sophomore,Natural Sciences,19,Off campus,Yes,21,Monthly,9.7,7.9,7.4,2.65,54,Moderate
+RSU113152,Sophomore,Business,19,Off campus,Yes,11,Rarely,12.5,7.0,5.7,2.74,50,Moderate
+RSU113162,Sophomore,Health Sciences,19,On campus,No,0,Weekly,6.9,7.4,0.7,2.66,53,Moderate
+RSU113176,Senior,Business,23,Off campus,Yes,19,Monthly,12.2,7.9,1.1,3.43,40,Low
+RSU113205,Junior,Business,20,Off campus,Yes,15,Rarely,11.3,6.9,3.0,2.31,42,Moderate
+RSU113210,Sophomore,Arts & Humanities,21,Off campus,Yes,24,Daily,13.5,4.8,4.0,3.08,38,Moderate
+RSU113212,Senior,Engineering,21,Off campus,Yes,11,Daily,21.0,6.2,3.8,3.52,44,High
+RSU113254,Sophomore,Social Sciences,19,On campus,Yes,15,Rarely,19.6,7.1,8.7,2.67,41,High
+RSU113270,Sophomore,Social Sciences,20,Off campus,Yes,23,Monthly,12.4,7.2,3.3,2.73,39,Very high
+RSU113279,Senior,Natural Sciences,21,Off campus,No,0,Weekly,15.0,7.1,4.5,3.26,52,Moderate
+RSU113300,First-year,Arts & Humanities,20,On campus,Yes,20,Rarely,8.0,8.3,3.0,2.74,57,Low
+RSU113323,Junior,Social Sciences,21,On campus,No,0,Monthly,13.0,7.4,5.1,3.16,36,Moderate
+RSU113334,Sophomore,Natural Sciences,22,Off campus,No,0,Daily,19.8,7.0,2.9,3.1,53,Moderate
+RSU113344,First-year,Social Sciences,19,On campus,Yes,11,Weekly,15.3,6.0,6.2,3.24,55,Moderate
+RSU113359,Senior,Health Sciences,22,On campus,No,0,Daily,22.6,7.9,1.9,3.92,54,Moderate
+RSU113361,Senior,Social Sciences,21,Off campus,Yes,15,Daily,16.6,6.7,5.1,3.02,52,Low
+RSU113362,First-year,Engineering,18,On campus,No,0,Monthly,12.2,6.1,4.2,3.54,28,Very high
+RSU113407,Sophomore,Arts & Humanities,19,On campus,Yes,34,Weekly,10.5,8.7,2.5,3.18,57,Low
+RSU113408,Sophomore,Arts & Humanities,19,On campus,Yes,22,Weekly,14.7,7.6,1.4,2.93,54,Low
+RSU113413,Junior,Arts & Humanities,22,Off campus,Yes,4,Never,8.2,6.4,7.1,2.51,47,Low
+RSU113449,First-year,Arts & Humanities,19,Off campus,No,0,Weekly,14.2,8.9,5.4,3.67,49,Low
+RSU113452,First-year,Natural Sciences,19,Off campus,No,0,Monthly,19.2,9.1,5.0,4.0,56,Moderate
+RSU113486,Junior,Engineering,21,Off campus,No,0,Rarely,12.4,8.6,4.2,3.49,50,High
+RSU113507,First-year,Engineering,19,On campus,Yes,17,Weekly,15.7,6.5,2.5,3.31,64,Low
+RSU113531,Sophomore,Social Sciences,20,Off campus,Yes,18,Weekly,9.8,7.4,2.1,2.86,42,High
+RSU113532,First-year,Arts & Humanities,19,Off campus,No,0,Monthly,10.7,6.6,4.9,2.48,56,Low
+RSU113549,Junior,Business,30,Off campus,Yes,10,Monthly,21.1,7.4,5.0,2.94,50,Moderate
+RSU113567,First-year,Business,19,On campus,Yes,10,Rarely,7.0,7.0,3.2,2.47,53,Moderate
+RSU113604,Sophomore,Engineering,19,Off campus,Yes,9,Weekly,14.0,6.8,4.9,3.64,51,Very low
+RSU113611,Senior,Social Sciences,21,Off campus,Yes,12,Daily,19.7,8.7,1.7,4.0,55,Moderate
+RSU113623,Junior,Natural Sciences,21,Off campus,No,0,Weekly,15.6,5.3,7.5,2.46,35,Moderate
+RSU113624,Senior,Health Sciences,22,On campus,Yes,18,Daily,21.1,7.4,4.7,3.07,42,Moderate
+RSU113630,Senior,Natural Sciences,21,Off campus,Yes,13,Monthly,14.9,6.6,4.1,3.56,64,Low
+RSU113651,Junior,Business,20,Off campus,Yes,15,Weekly,14.6,6.9,5.2,2.4,43,High
+RSU113684,Sophomore,Natural Sciences,19,On campus,No,0,Weekly,15.7,7.1,4.2,3.07,47,Moderate
+RSU113685,Senior,Engineering,22,Off campus,No,0,Rarely,11.0,6.8,4.1,2.81,52,Moderate
+RSU113689,Sophomore,Social Sciences,19,On campus,No,0,Monthly,15.0,5.4,2.7,3.8,55,Very low
+RSU113692,Senior,Business,22,Off campus,No,0,Never,12.8,7.0,2.7,2.92,50,Moderate
+RSU113704,Sophomore,Arts & Humanities,19,On campus,No,0,Weekly,24.1,7.7,5.3,3.85,50,Moderate
+RSU113706,Senior,Social Sciences,35,Off campus,Yes,16,Weekly,15.5,7.4,3.7,3.12,51,High
+RSU113730,Senior,Business,23,On campus,No,0,Monthly,19.5,6.8,4.4,3.55,52,Moderate
+RSU113742,First-year,Social Sciences,20,On campus,Yes,26,Weekly,14.6,6.7,8.3,2.43,36,Moderate
+RSU113744,Senior,Business,21,Off campus,Yes,13,Never,6.9,7.7,3.9,3.07,42,High
+RSU113772,Sophomore,Engineering,20,On campus,Yes,10,Weekly,19.9,6.3,2.9,3.37,27,Moderate
+RSU113778,Senior,Health Sciences,21,Off campus,Yes,13,Daily,11.2,7.7,5.7,2.85,52,Moderate
+RSU113779,Senior,Social Sciences,22,On campus,Yes,26,Weekly,11.9,6.8,4.5,3.18,47,Moderate
+RSU113843,Sophomore,Health Sciences,19,Off campus,Yes,11,Rarely,15.0,7.7,4.5,3.0,35,High
+RSU113879,Sophomore,Arts & Humanities,20,Off campus,Yes,12,Rarely,13.1,5.5,4.9,3.01,24,Very high
+RSU113905,Junior,Business,20,Off campus,Yes,12,Never,5.2,6.5,7.3,2.52,49,Low
+RSU113964,Senior,Arts & Humanities,21,Off campus,No,0,Monthly,23.8,6.7,6.0,4.0,47,Moderate
+RSU113967,Junior,Arts & Humanities,21,Off campus,Yes,14,Rarely,15.0,5.0,8.0,2.34,42,High
+RSU113995,Sophomore,Natural Sciences,20,On campus,No,0,Rarely,22.0,8.5,0.3,2.99,69,Moderate
+RSU114010,First-year,Engineering,18,Off campus,Yes,23,Daily,20.2,7.2,4.1,3.74,37,High
+RSU114055,Sophomore,Business,28,On campus,Yes,20,Daily,14.3,6.5,5.3,2.89,48,High
+RSU114064,Sophomore,Business,22,Off campus,No,0,Rarely,4.6,8.0,2.7,2.59,50,High
+RSU114066,Sophomore,Social Sciences,20,On campus,Yes,22,Rarely,5.3,6.9,4.3,2.82,49,Moderate
+RSU114090,Sophomore,Business,19,On campus,No,0,Weekly,18.7,8.0,5.5,3.3,42,High
+RSU114096,Senior,Natural Sciences,22,Off campus,No,0,Never,3.4,8.1,1.8,3.4,59,Low
+RSU114111,First-year,Natural Sciences,18,On campus,Yes,17,Daily,19.9,8.8,1.2,3.25,63,Very low
+RSU114160,First-year,Natural Sciences,19,On campus,No,0,Rarely,9.8,6.7,2.9,2.93,51,Low
+RSU114234,Sophomore,Engineering,19,On campus,Yes,22,Weekly,12.3,5.9,5.5,2.31,38,High
+RSU114242,Senior,Arts & Humanities,24,Off campus,Yes,18,Weekly,10.8,7.2,4.5,2.96,41,Low
+RSU114268,Sophomore,Natural Sciences,19,On campus,No,0,Monthly,18.7,7.6,2.4,3.33,34,Moderate
+RSU114289,First-year,Arts & Humanities,20,Off campus,Yes,14,Weekly,9.5,7.6,4.4,2.25,52,Low
+RSU114292,First-year,Health Sciences,18,On campus,No,0,Weekly,18.6,6.4,4.6,2.12,45,Moderate
+RSU114309,First-year,Business,18,Off campus,No,0,Never,4.0,7.7,3.3,2.47,44,Moderate
+RSU114318,Sophomore,Natural Sciences,20,On campus,Yes,12,Never,13.8,7.9,5.0,3.27,47,Low
+RSU114322,Senior,Business,21,Off campus,Yes,26,Rarely,16.9,6.2,5.2,3.39,40,Low
+RSU114332,First-year,Engineering,20,On campus,Yes,11,Monthly,10.9,7.8,2.7,3.19,47,Moderate
+RSU114346,Junior,Health Sciences,20,On campus,Yes,15,Weekly,15.5,6.6,6.9,2.3,44,Very high
+RSU114353,Senior,Health Sciences,23,On campus,Yes,12,Never,5.7,7.6,2.5,3.15,54,High
+RSU114361,Senior,Business,21,Off campus,No,0,Rarely,8.6,6.5,5.0,2.93,41,High
+RSU114368,Senior,Business,21,Off campus,Yes,14,Weekly,12.2,7.8,1.9,4.0,54,Moderate
+RSU114401,Senior,Arts & Humanities,21,Off campus,Yes,9,Rarely,6.3,7.4,4.4,2.9,46,Moderate
+RSU114403,Senior,Social Sciences,24,Off campus,No,0,Weekly,24.4,6.0,6.1,3.31,55,Moderate
+RSU114404,Junior,Social Sciences,20,On campus,No,0,Daily,18.2,8.6,2.7,3.29,57,Low
+RSU114409,Senior,Natural Sciences,22,Off campus,Yes,18,Rarely,5.9,7.2,5.7,2.86,44,Moderate
+RSU114423,Senior,Business,21,On campus,Yes,24,Daily,12.4,7.6,3.1,3.34,52,Moderate
+RSU114457,Senior,Business,21,Off campus,Yes,18,Weekly,14.2,7.0,7.0,3.15,33,Moderate
+RSU114468,Sophomore,Engineering,19,On campus,No,0,Monthly,19.8,6.1,6.9,2.88,48,Low
+RSU114475,Junior,Business,21,On campus,No,0,Monthly,11.6,7.6,4.8,3.22,32,High
+RSU114490,Junior,Social Sciences,20,Off campus,No,0,Weekly,12.0,7.7,4.2,3.1,31,High
+RSU114528,Sophomore,Arts & Humanities,19,On campus,No,0,Daily,18.5,8.9,3.5,3.37,54,Moderate
+RSU114531,First-year,Health Sciences,18,On campus,Yes,19,Weekly,11.6,7.7,4.8,2.55,62,Low
+RSU114539,Sophomore,Health Sciences,19,On campus,Yes,17,Monthly,12.7,8.9,4.2,2.8,57,High
+RSU114545,Junior,Business,21,Off campus,No,0,Rarely,15.8,10.1,3.6,3.24,53,Moderate
+RSU114590,Sophomore,Natural Sciences,24,Off campus,No,0,Daily,25.2,7.7,5.4,3.81,52,Moderate
+RSU114626,Sophomore,Business,19,On campus,No,0,Weekly,20.3,6.8,3.1,3.18,49,Low
+RSU114649,Senior,Engineering,21,Off campus,No,0,Monthly,16.3,6.8,5.7,3.89,47,High
+RSU114660,Senior,Business,22,Off campus,No,0,Daily,22.5,8.9,3.6,4.0,56,Low
+RSU114665,Sophomore,Arts & Humanities,20,On campus,No,0,Rarely,12.7,8.2,4.3,2.9,50,Moderate
+RSU114684,Sophomore,Health Sciences,20,On campus,No,0,Daily,21.7,9.0,6.5,3.54,58,High
+RSU114767,Junior,Business,20,On campus,No,0,Rarely,10.6,6.5,4.9,2.69,32,Moderate
+RSU114782,First-year,Natural Sciences,18,On campus,No,0,Weekly,21.0,6.4,5.3,3.17,49,Low
+RSU114786,Sophomore,Natural Sciences,19,On campus,No,0,Never,12.4,7.0,8.3,3.38,43,High
+RSU114801,First-year,Arts & Humanities,31,On campus,No,0,Monthly,17.0,6.0,1.9,3.53,53,High
+RSU114824,First-year,Business,18,On campus,No,0,Never,5.5,8.0,4.4,3.43,46,Moderate
+RSU114849,Senior,Business,21,Off campus,No,0,Weekly,16.3,7.5,4.4,3.32,55,Low
+RSU114859,First-year,Social Sciences,19,On campus,No,0,Daily,18.1,9.0,4.0,3.42,53,Moderate
+RSU114877,First-year,Social Sciences,18,Off campus,No,0,Daily,14.6,6.7,4.2,2.84,40,High
+RSU114878,Sophomore,Engineering,19,Off campus,No,0,Monthly,11.5,7.3,6.4,2.31,48,Low
+RSU114889,First-year,Health Sciences,20,Off campus,Yes,4,Daily,14.1,4.9,4.4,3.4,47,High
+RSU114890,Sophomore,Health Sciences,20,On campus,No,0,Monthly,14.9,6.8,6.6,2.66,45,High
+RSU114897,Sophomore,Social Sciences,19,On campus,Yes,26,Weekly,17.4,7.7,4.2,3.29,43,Moderate
+RSU114898,First-year,Business,18,On campus,No,0,Weekly,26.6,7.5,4.5,4.0,49,Moderate
+RSU114899,Sophomore,Engineering,20,On campus,No,0,Rarely,17.1,8.2,4.8,4.0,50,Low
+RSU114903,Sophomore,Arts & Humanities,20,On campus,Yes,12,Rarely,2.7,6.2,3.4,2.24,35,Very high
+RSU114916,Senior,Arts & Humanities,22,On campus,Yes,12,Monthly,12.0,8.8,2.7,3.03,41,Low
+RSU114922,Junior,Business,20,Off campus,No,0,Monthly,9.2,8.0,3.0,3.24,62,Very low
+RSU114928,Senior,Social Sciences,21,On campus,No,0,Weekly,18.5,5.9,4.4,2.66,34,Very high
+RSU114958,First-year,Natural Sciences,18,On campus,No,0,Daily,11.0,7.3,5.0,3.02,52,Low
+RSU114960,Sophomore,Social Sciences,19,On campus,No,0,Monthly,24.6,6.5,4.9,3.56,33,High
+RSU114962,First-year,Business,18,On campus,No,0,Rarely,12.0,7.3,4.5,3.22,45,High
+RSU115025,Junior,Business,22,On campus,Yes,23,Monthly,14.4,8.4,4.8,3.15,39,Low
+RSU115026,First-year,Engineering,18,On campus,Yes,29,Monthly,15.0,6.8,4.8,2.52,43,High
+RSU115036,Junior,Business,20,On campus,No,0,Daily,31.5,6.4,4.3,3.3,44,Moderate
+RSU115049,Senior,Social Sciences,21,Off campus,No,0,Rarely,9.5,7.9,8.2,3.3,60,Moderate
+RSU115077,First-year,Health Sciences,20,On campus,No,0,Weekly,13.0,8.2,4.4,3.19,48,Moderate
+RSU115086,Sophomore,Natural Sciences,19,On campus,Yes,4,Daily,14.0,7.1,2.9,2.57,40,Moderate
+RSU115091,Sophomore,Business,21,Off campus,No,0,Weekly,19.6,6.8,4.4,2.99,31,Very high
+RSU115126,Junior,Engineering,20,Off campus,Yes,13,Weekly,19.3,7.8,4.7,3.68,59,Low
+RSU115149,Senior,Health Sciences,22,Off campus,Yes,21,Weekly,9.9,8.0,4.6,2.91,52,Moderate
+RSU115174,Sophomore,Natural Sciences,19,On campus,Yes,22,Weekly,18.2,6.8,5.7,3.09,47,Low
+RSU115175,Junior,Social Sciences,20,Off campus,No,0,Daily,24.8,7.6,4.1,3.13,49,Very low
+RSU115192,Sophomore,Business,19,On campus,Yes,11,Weekly,17.7,6.4,4.6,2.78,47,High
+RSU115204,Sophomore,Business,20,On campus,No,0,Weekly,18.4,7.6,6.3,3.88,45,Low
+RSU115274,Junior,Business,21,Off campus,Yes,12,Monthly,12.3,8.0,4.1,2.69,47,Very high
+RSU115292,Sophomore,Business,20,On campus,Yes,21,Weekly,18.5,6.9,5.1,3.15,52,Moderate
+RSU115302,Sophomore,Health Sciences,20,On campus,No,0,Monthly,4.2,8.4,3.7,3.3,51,High
+RSU115305,Senior,Social Sciences,25,Off campus,No,0,Rarely,11.5,6.7,1.9,2.16,42,High
+RSU115316,First-year,Health Sciences,19,On campus,No,0,Weekly,18.3,7.8,3.7,3.57,46,Low
+RSU115318,Sophomore,Natural Sciences,20,Off campus,No,0,Rarely,17.3,7.0,3.3,2.78,44,Moderate
+RSU115325,First-year,Business,18,On campus,No,0,Rarely,22.3,8.0,4.2,3.6,49,Moderate
+RSU115332,Sophomore,Health Sciences,31,Off campus,No,0,Monthly,13.2,7.4,6.5,2.68,44,High
+RSU115351,First-year,Social Sciences,19,On campus,Yes,21,Monthly,15.3,7.1,2.3,3.04,62,Low
+RSU115354,First-year,Natural Sciences,19,Off campus,No,0,Monthly,14.4,8.0,5.1,3.3,50,High
+RSU115358,First-year,Social Sciences,18,Off campus,Yes,14,Daily,16.3,8.0,2.0,4.0,51,High
+RSU115359,Sophomore,Health Sciences,19,Off campus,Yes,20,Weekly,16.6,7.0,5.7,3.04,46,Moderate
+RSU115373,Senior,Arts & Humanities,22,Off campus,Yes,23,Daily,14.9,6.7,4.3,3.21,45,Low
+RSU115379,First-year,Engineering,18,On campus,No,0,Weekly,16.6,7.8,2.9,4.0,46,Low
+RSU115382,First-year,Natural Sciences,19,On campus,No,0,Weekly,12.1,8.7,2.3,3.27,45,Moderate
+RSU115410,Junior,Engineering,20,Off campus,Yes,10,Weekly,19.0,6.4,4.3,3.23,44,Moderate
+RSU115421,Senior,Natural Sciences,21,Off campus,Yes,6,Monthly,16.8,7.0,5.2,3.06,52,Moderate
+RSU115431,First-year,Engineering,20,Off campus,No,0,Monthly,14.6,6.6,3.6,3.13,43,Moderate
+RSU115449,Junior,Business,21,Off campus,No,0,Weekly,20.6,6.5,8.0,3.24,43,Moderate
+RSU115480,Junior,Business,21,Off campus,Yes,17,Rarely,8.1,8.1,2.3,3.18,59,Moderate
+RSU115490,Senior,Engineering,21,Off campus,Yes,10,Rarely,18.2,7.5,4.3,3.53,49,High
+RSU115501,Sophomore,Business,20,On campus,Yes,17,Never,9.2,6.9,8.0,2.04,28,High
+RSU115509,Sophomore,Health Sciences,19,Off campus,No,0,Rarely,14.4,6.0,7.4,2.92,48,Moderate
+RSU115522,Sophomore,Natural Sciences,19,On campus,Yes,10,Rarely,14.3,7.1,5.5,3.25,51,High
+RSU115549,Sophomore,Engineering,19,On campus,No,0,Weekly,25.0,8.1,5.1,3.54,55,Low
+RSU115552,Sophomore,Engineering,20,On campus,No,0,Never,9.1,7.5,4.2,2.72,52,Low
+RSU115556,Junior,Business,23,Off campus,Yes,21,Weekly,14.0,6.3,5.4,2.84,53,Low
+RSU115558,Sophomore,Business,21,Off campus,No,0,Never,16.9,6.5,6.6,3.11,42,High
+RSU115566,First-year,Arts & Humanities,21,On campus,No,0,Daily,9.0,6.7,5.7,2.32,37,Moderate
+RSU115572,Sophomore,Engineering,20,On campus,Yes,24,Monthly,18.1,6.9,3.7,3.52,38,Moderate
+RSU115616,Sophomore,Business,20,On campus,No,0,Never,4.9,6.5,5.2,2.42,52,Moderate
+RSU115618,First-year,Natural Sciences,19,Off campus,No,0,Monthly,12.0,7.9,3.8,2.98,51,Low
+RSU115649,Sophomore,Social Sciences,20,Off campus,Yes,15,Never,3.5,8.1,5.3,2.42,44,Moderate
+RSU115655,Sophomore,Natural Sciences,19,Off campus,Yes,14,Rarely,10.6,7.0,6.0,2.09,38,High
+RSU115659,Sophomore,Health Sciences,19,On campus,No,0,Rarely,7.0,6.3,5.9,2.68,45,High
+RSU115681,First-year,Arts & Humanities,19,On campus,No,0,Weekly,20.6,7.9,5.7,2.86,48,Moderate
+RSU115696,Junior,Natural Sciences,21,Off campus,No,0,Daily,26.3,6.6,3.9,3.53,51,Moderate
+RSU115703,Senior,Social Sciences,21,Off campus,Yes,21,Rarely,10.4,5.8,5.4,2.17,53,Very low
+RSU115705,Junior,Natural Sciences,23,Off campus,No,0,Rarely,17.7,7.5,3.0,2.43,48,High
+RSU115718,First-year,Health Sciences,18,On campus,Yes,13,Never,10.2,4.5,9.5,2.39,35,Moderate
+RSU115721,Senior,Social Sciences,21,On campus,Yes,10,Never,12.3,8.6,6.4,2.72,62,Low
+RSU115723,First-year,Natural Sciences,18,On campus,Yes,17,Daily,21.6,7.0,5.5,2.79,55,Moderate
+RSU115733,First-year,Business,18,On campus,No,0,Monthly,15.2,7.5,1.8,3.4,55,Moderate
+RSU115780,Senior,Social Sciences,21,On campus,Yes,16,Weekly,17.1,7.5,1.7,3.28,68,Low
+RSU115819,Sophomore,Arts & Humanities,30,On campus,No,0,Rarely,4.0,6.7,5.6,2.59,37,High
+RSU115828,First-year,Business,18,Off campus,No,0,Daily,20.9,7.7,2.3,3.82,51,Moderate
+RSU115864,First-year,Health Sciences,19,On campus,No,0,Weekly,21.0,7.1,3.3,3.92,42,High
+RSU115878,Sophomore,Engineering,20,On campus,Yes,14,Monthly,11.1,8.8,4.8,2.75,42,Moderate
+RSU115898,First-year,Social Sciences,18,Off campus,No,0,Rarely,8.8,6.1,6.5,2.73,44,High
+RSU115903,First-year,Engineering,18,On campus,No,0,Rarely,15.6,5.7,5.5,2.78,56,Moderate
+RSU115907,Sophomore,Health Sciences,19,On campus,Yes,20,Rarely,6.1,6.3,5.3,1.63,35,Moderate
+RSU115934,Senior,Social Sciences,23,On campus,Yes,16,Rarely,12.2,7.1,3.9,2.77,40,Moderate
+RSU115949,Junior,Social Sciences,21,Off campus,Yes,21,Weekly,19.5,6.2,5.0,3.61,52,Moderate
+RSU115957,Junior,Business,27,Off campus,Yes,18,Never,0.0,7.9,6.3,2.22,48,Moderate
+RSU115961,Sophomore,Engineering,20,On campus,Yes,12,Weekly,18.0,6.4,8.7,2.81,39,High
+RSU116002,Junior,Arts & Humanities,21,Off campus,Yes,17,Monthly,18.4,5.6,5.0,2.99,44,High
+RSU116027,Junior,Engineering,23,Off campus,No,0,Rarely,16.4,7.8,5.5,2.75,52,Moderate
+RSU116039,Sophomore,Arts & Humanities,20,On campus,No,0,Daily,15.7,8.6,3.8,3.76,46,Low
+RSU116043,Senior,Engineering,33,Off campus,No,0,Monthly,21.9,6.4,7.4,3.41,44,Moderate
+RSU116044,First-year,Arts & Humanities,19,On campus,No,0,Daily,18.2,8.3,3.9,3.7,38,High
+RSU116075,Senior,Arts & Humanities,23,Off campus,Yes,9,Weekly,18.9,7.0,6.1,2.55,58,Moderate
+RSU116078,First-year,Health Sciences,19,Off campus,No,0,Weekly,13.2,6.4,8.0,2.6,60,Low
+RSU116091,Junior,Arts & Humanities,21,Off campus,Yes,9,Never,10.8,7.6,6.0,3.7,48,Moderate
+RSU116102,First-year,Arts & Humanities,20,Off campus,Yes,22,Rarely,8.0,6.4,6.8,2.45,36,Moderate
+RSU116106,First-year,Engineering,18,On campus,Yes,22,Monthly,16.0,7.7,3.3,3.71,46,Low
+RSU116116,Sophomore,Health Sciences,19,On campus,No,0,Rarely,5.0,7.1,5.2,2.64,39,Low
+RSU116136,First-year,Business,18,On campus,Yes,23,Rarely,14.4,6.0,4.3,2.36,49,Moderate
+RSU116139,Senior,Business,22,Off campus,No,0,Never,8.9,6.4,5.3,2.81,56,Moderate
+RSU116142,Junior,Health Sciences,21,Off campus,No,0,Weekly,17.3,8.5,4.1,3.85,63,Moderate
+RSU116144,First-year,Arts & Humanities,18,On campus,No,0,Daily,19.4,8.4,4.8,3.01,53,Moderate
+RSU116151,Sophomore,Social Sciences,19,On campus,Yes,17,Weekly,10.9,7.0,3.9,2.98,48,Moderate
+RSU116195,Sophomore,Health Sciences,20,Off campus,No,0,Rarely,15.9,8.0,5.1,3.8,48,Moderate
+RSU116202,Senior,Arts & Humanities,22,Off campus,Yes,19,Monthly,8.4,7.2,3.9,2.61,48,Low
+RSU116210,Junior,Natural Sciences,29,Off campus,No,0,Rarely,14.4,7.3,3.4,3.85,55,Low
+RSU116239,Sophomore,Natural Sciences,19,On campus,No,0,Never,3.3,7.1,3.7,2.65,51,Moderate
+RSU116252,Senior,Engineering,21,Off campus,No,0,Weekly,28.5,7.8,5.4,3.63,37,Moderate
+RSU116269,Sophomore,Business,20,Off campus,No,0,Rarely,11.6,6.8,4.1,3.12,56,Moderate
+RSU116284,First-year,Health Sciences,18,On campus,Yes,23,Rarely,11.2,4.5,4.7,1.72,28,Low
+RSU116295,Sophomore,Arts & Humanities,19,On campus,Yes,17,Weekly,14.4,7.6,4.8,2.64,42,Moderate
+RSU116297,First-year,Business,18,On campus,Yes,21,Never,4.2,5.9,5.2,2.44,59,Moderate
+RSU116316,Sophomore,Health Sciences,19,On campus,Yes,11,Daily,18.4,6.7,6.0,3.2,58,Low
+RSU116320,First-year,Arts & Humanities,18,On campus,No,0,Weekly,19.7,8.3,4.6,3.52,41,Moderate
+RSU116350,Senior,Natural Sciences,21,Off campus,No,0,Daily,23.9,7.6,3.9,3.42,47,Moderate
+RSU116369,First-year,Natural Sciences,18,On campus,No,0,Daily,17.5,7.7,4.2,3.86,48,Low
+RSU116376,First-year,Health Sciences,19,On campus,No,0,Weekly,12.3,5.8,6.9,2.76,39,High
+RSU116396,First-year,Engineering,28,On campus,Yes,13,Daily,26.0,7.6,1.7,3.43,60,Moderate
+RSU116414,Sophomore,Social Sciences,19,On campus,Yes,13,Weekly,18.2,7.4,3.7,3.61,53,High
+RSU116439,Senior,Social Sciences,23,Off campus,Yes,18,Daily,9.9,6.6,3.2,3.08,36,Moderate
+RSU116440,First-year,Health Sciences,19,Off campus,No,0,Monthly,13.5,7.2,8.1,1.85,52,Very high
+RSU116531,Senior,Health Sciences,21,Off campus,Yes,11,Weekly,18.9,6.8,4.4,2.97,27,Moderate
+RSU116542,Sophomore,Social Sciences,19,Off campus,Yes,14,Never,6.4,4.8,6.0,2.45,45,Low
+RSU116543,Sophomore,Natural Sciences,21,Off campus,Yes,24,Never,0.0,6.6,4.6,1.47,46,Very low
+RSU116546,First-year,Engineering,20,Off campus,Yes,18,Weekly,19.6,5.0,5.9,3.03,45,Low
+RSU116552,Sophomore,Health Sciences,19,On campus,Yes,19,Daily,14.0,5.6,4.1,3.17,43,High
+RSU116581,Senior,Social Sciences,21,Off campus,Yes,17,Weekly,16.1,6.4,4.5,2.66,52,Moderate
+RSU116595,Junior,Arts & Humanities,20,On campus,No,0,Weekly,20.4,7.8,4.3,3.41,40,High
+RSU116600,Sophomore,Social Sciences,21,On campus,Yes,9,Rarely,11.2,8.9,3.7,3.28,52,Moderate
+RSU116627,First-year,Engineering,18,On campus,No,0,Weekly,20.8,7.8,3.6,3.89,48,Moderate
+RSU116650,Junior,Business,20,Off campus,Yes,13,Weekly,16.0,8.1,6.8,2.87,64,Low
+RSU116709,Sophomore,Natural Sciences,19,On campus,No,0,Rarely,11.8,8.2,1.4,3.31,52,High
+RSU116729,Sophomore,Natural Sciences,19,On campus,Yes,29,Weekly,10.6,7.5,4.4,2.57,44,High
+RSU116742,First-year,Health Sciences,19,On campus,No,0,Monthly,10.0,7.0,3.7,3.04,49,High
+RSU116747,First-year,Health Sciences,18,Off campus,Yes,30,Weekly,23.1,6.7,4.9,2.43,48,Moderate
+RSU116757,Senior,Natural Sciences,21,Off campus,Yes,20,Rarely,11.1,5.7,7.4,1.97,29,High
+RSU116780,First-year,Health Sciences,18,On campus,No,0,Rarely,5.7,7.2,6.9,2.59,40,High
+RSU116798,First-year,Engineering,20,On campus,Yes,16,Weekly,13.5,4.8,6.8,2.08,34,Moderate
+RSU116815,First-year,Health Sciences,18,On campus,Yes,27,Weekly,10.1,8.1,2.0,2.78,43,High
+RSU116828,Senior,Business,22,Off campus,Yes,7,Monthly,13.9,6.1,4.0,2.84,57,Moderate
+RSU116832,First-year,Business,20,On campus,Yes,18,Rarely,7.8,8.1,4.0,2.85,52,Low
+RSU116844,Junior,Arts & Humanities,20,Off campus,Yes,10,Weekly,14.0,6.4,6.7,2.55,49,Low
+RSU116851,Junior,Health Sciences,29,Off campus,No,0,Daily,25.3,8.1,4.6,3.62,49,High
+RSU116862,First-year,Health Sciences,18,On campus,Yes,16,Monthly,14.1,9.5,3.9,3.42,44,Low
+RSU116863,First-year,Business,18,Off campus,Yes,18,Daily,16.1,7.0,4.1,2.75,41,Moderate
+RSU116865,Senior,Social Sciences,21,On campus,No,0,Rarely,10.1,7.0,5.7,2.79,55,Very low
+RSU116876,Sophomore,Business,19,Off campus,Yes,11,Monthly,19.7,7.8,5.5,2.9,50,Moderate
+RSU116882,Sophomore,Engineering,27,Off campus,Yes,9,Rarely,17.7,6.1,4.5,3.35,42,Moderate
+RSU116889,First-year,Social Sciences,18,On campus,No,0,Weekly,16.0,8.3,3.1,2.95,48,Moderate
+RSU116900,First-year,Natural Sciences,20,Off campus,No,0,Weekly,26.5,6.9,1.4,3.61,53,Moderate
+RSU116905,First-year,Business,18,Off campus,Yes,18,Weekly,10.9,8.0,3.2,2.77,65,Moderate
+RSU116921,First-year,Health Sciences,18,Off campus,No,0,Monthly,13.7,8.3,5.5,2.89,48,Low
+RSU116922,First-year,Engineering,18,On campus,No,0,Rarely,16.9,7.3,3.9,3.24,47,Moderate
+RSU116923,Junior,Arts & Humanities,20,On campus,Yes,21,Monthly,7.2,5.7,7.6,2.24,41,Moderate
+RSU116945,Senior,Natural Sciences,21,Off campus,Yes,23,Weekly,9.8,7.4,5.0,2.65,44,Low
+RSU116956,Senior,Engineering,22,Off campus,Yes,21,Daily,21.6,5.8,3.1,3.01,46,Low
+RSU116957,Junior,Arts & Humanities,20,On campus,Yes,11,Rarely,7.4,7.3,6.2,3.03,36,Moderate
+RSU116982,Sophomore,Engineering,19,On campus,No,0,Rarely,17.2,8.1,2.1,2.81,60,Low
+RSU116988,Senior,Natural Sciences,22,Off campus,Yes,26,Monthly,12.7,5.8,6.1,2.98,52,Moderate
+RSU116995,Junior,Social Sciences,20,Off campus,No,0,Never,4.7,7.1,5.4,2.72,58,Very low
+RSU116998,Senior,Engineering,22,Off campus,Yes,22,Daily,20.9,8.0,5.4,3.25,47,Moderate
+RSU117004,Junior,Business,22,On campus,Yes,10,Rarely,19.3,7.7,5.7,3.72,48,Low
+RSU117007,Junior,Engineering,20,Off campus,Yes,21,Weekly,16.5,7.8,3.3,3.1,50,Moderate
+RSU117022,First-year,Engineering,23,Off campus,No,0,Monthly,19.9,7.3,4.9,3.32,44,Moderate
+RSU117025,Senior,Health Sciences,21,Off campus,Yes,8,Monthly,12.5,8.8,6.4,3.58,38,High
+RSU117039,Sophomore,Engineering,22,On campus,Yes,4,Rarely,9.4,6.5,5.4,3.22,36,High
+RSU117059,Junior,Business,20,Off campus,Yes,13,Monthly,18.4,6.5,3.7,3.56,43,High
+RSU117068,First-year,Business,18,On campus,No,0,Weekly,20.7,7.3,2.6,3.26,49,Very low
+RSU117069,Junior,Engineering,21,Off campus,No,0,Rarely,19.2,6.3,9.2,2.96,46,Low
+RSU117089,First-year,Arts & Humanities,18,On campus,No,0,Never,9.2,8.1,4.7,3.56,52,Moderate
+RSU117100,Sophomore,Health Sciences,19,On campus,Yes,16,Never,5.1,7.7,7.3,2.87,56,High
+RSU117144,Senior,Social Sciences,32,Off campus,No,0,Rarely,12.7,7.4,5.8,3.39,45,Moderate
+RSU117207,Sophomore,Business,20,On campus,Yes,21,Never,11.4,6.1,4.3,2.94,54,Moderate
+RSU117282,First-year,Natural Sciences,21,Off campus,Yes,16,Monthly,14.1,6.7,3.6,2.8,39,High
+RSU117295,Junior,Arts & Humanities,22,Off campus,No,0,Never,1.9,6.7,7.0,2.63,46,Moderate
+RSU117338,Senior,Engineering,21,Off campus,Yes,17,Rarely,12.4,7.0,4.2,3.56,45,High
+RSU117342,First-year,Social Sciences,30,On campus,Yes,4,Weekly,15.5,7.4,5.0,3.42,54,Low
+RSU117351,Sophomore,Arts & Humanities,20,Off campus,Yes,23,Never,10.3,6.5,6.4,2.87,45,High
+RSU117362,Sophomore,Engineering,19,Off campus,Yes,10,Never,10.9,7.5,6.0,3.46,44,Moderate
+RSU117376,Sophomore,Engineering,20,On campus,No,0,Weekly,23.6,8.0,7.3,3.73,49,Moderate
+RSU117387,Junior,Social Sciences,21,On campus,Yes,19,Weekly,15.5,6.3,4.2,2.86,38,Moderate
+RSU117389,First-year,Natural Sciences,18,On campus,Yes,12,Monthly,3.2,7.3,3.5,3.04,53,Moderate
+RSU117403,First-year,Business,23,Off campus,Yes,16,Monthly,13.7,9.3,3.0,3.15,54,Moderate
+RSU117417,Senior,Engineering,22,On campus,No,0,Monthly,13.7,5.0,3.9,3.38,56,Low
+RSU117437,Senior,Natural Sciences,22,Off campus,Yes,9,Weekly,14.7,6.7,3.0,2.81,48,High
+RSU117447,Sophomore,Engineering,19,On campus,Yes,10,Weekly,11.6,7.6,0.4,3.04,56,Moderate
+RSU117472,First-year,Business,19,On campus,No,0,Weekly,5.4,8.5,4.8,2.82,49,High
+RSU117487,Junior,Natural Sciences,20,On campus,No,0,Weekly,14.7,8.3,4.7,2.98,45,Low
+RSU117516,Senior,Health Sciences,22,Off campus,Yes,17,Weekly,18.9,7.9,3.7,3.42,43,Moderate
+RSU117521,Junior,Social Sciences,20,Off campus,No,0,Weekly,13.8,8.3,7.9,2.66,49,Moderate
+RSU117573,Senior,Business,21,Off campus,No,0,Monthly,12.2,7.0,6.1,3.22,53,Moderate
+RSU117626,Junior,Business,21,Off campus,No,0,Rarely,18.0,6.1,4.5,2.79,39,Moderate
+RSU117630,First-year,Health Sciences,18,On campus,No,0,Never,6.9,5.2,7.1,1.91,33,High
+RSU117661,First-year,Social Sciences,18,Off campus,No,0,Daily,22.8,7.1,2.2,3.13,50,High
+RSU117665,Junior,Social Sciences,20,Off campus,Yes,16,Monthly,16.7,7.1,3.2,3.4,52,Low
+RSU117696,First-year,Social Sciences,21,On campus,No,0,Rarely,12.8,7.1,5.6,2.56,43,High
+RSU117710,Sophomore,Engineering,19,On campus,No,0,Daily,24.0,6.7,2.9,4.0,53,Low
+RSU117713,Senior,Social Sciences,21,Off campus,Yes,10,Rarely,14.2,5.3,4.1,2.99,57,Moderate
+RSU117730,Junior,Social Sciences,21,On campus,No,0,Weekly,17.2,7.1,5.6,2.97,38,High
+RSU117733,Junior,Natural Sciences,20,Off campus,No,0,Daily,19.1,4.8,5.5,3.09,37,Moderate
+RSU117736,First-year,Engineering,34,Off campus,Yes,28,Rarely,12.5,6.5,8.0,2.6,47,Moderate
+RSU117752,First-year,Business,19,On campus,Yes,16,Rarely,11.2,7.5,6.5,2.9,54,Moderate
+RSU117760,Sophomore,Engineering,20,On campus,Yes,17,Weekly,11.7,6.5,5.0,2.83,42,High
+RSU117802,Junior,Business,20,On campus,Yes,20,Daily,22.3,7.1,2.1,3.73,51,Low
+RSU117804,Sophomore,Business,19,On campus,No,0,Never,2.2,7.3,4.6,3.1,52,Moderate
+RSU117819,Junior,Arts & Humanities,21,Off campus,Yes,15,Monthly,13.9,7.2,4.5,2.82,45,Low
+RSU117827,Sophomore,Natural Sciences,20,On campus,No,0,Never,14.4,7.9,3.7,3.64,35,High
+RSU117845,Senior,Natural Sciences,21,Off campus,No,0,Rarely,15.3,7.7,8.4,3.4,43,Moderate
+RSU117846,Junior,Engineering,20,Off campus,No,0,Rarely,9.1,7.1,6.2,2.62,47,Moderate
+RSU117871,Senior,Arts & Humanities,23,Off campus,No,0,Rarely,9.7,8.2,4.7,3.62,45,Moderate
+RSU117900,Junior,Health Sciences,20,Off campus,No,0,Rarely,9.3,7.5,4.1,2.76,53,Low
+RSU117917,First-year,Business,19,On campus,No,0,Never,4.5,5.9,3.6,3.25,42,High
+RSU117919,Senior,Business,25,Off campus,No,0,Rarely,8.9,6.1,7.0,3.39,32,Very high
+RSU117926,First-year,Natural Sciences,19,Off campus,Yes,11,Monthly,12.0,6.9,7.0,2.6,26,Very high
+RSU117931,First-year,Business,18,On campus,No,0,Rarely,10.9,8.7,3.7,3.33,58,Moderate
+RSU117936,Senior,Health Sciences,22,On campus,Yes,13,Never,10.9,7.3,4.9,2.7,47,High
+RSU117961,Junior,Arts & Humanities,20,Off campus,Yes,10,Rarely,7.4,6.6,5.2,2.91,43,Very high
+RSU117965,Sophomore,Health Sciences,19,Off campus,No,0,Monthly,5.6,7.0,1.7,2.53,52,Low
+RSU117980,Junior,Arts & Humanities,21,Off campus,Yes,18,Rarely,6.4,7.7,6.2,3.01,47,Moderate
+RSU117999,Sophomore,Health Sciences,19,Off campus,Yes,20,Weekly,17.0,5.5,2.9,3.34,35,High
+RSU118005,Junior,Business,20,Off campus,Yes,11,Never,8.3,6.7,3.1,2.79,48,Moderate
+RSU118024,Senior,Natural Sciences,21,Off campus,Yes,18,Monthly,15.5,8.4,4.9,3.31,48,Moderate
+RSU118027,Sophomore,Natural Sciences,21,Off campus,No,0,Weekly,19.4,7.8,6.6,3.32,56,Very low
+RSU118033,Junior,Social Sciences,20,Off campus,No,0,Rarely,9.7,8.6,1.7,3.57,55,Moderate
+RSU118055,Sophomore,Health Sciences,19,On campus,Yes,15,Rarely,16.4,5.2,5.9,2.78,48,Moderate
+RSU118083,Junior,Arts & Humanities,32,Off campus,No,0,Never,10.6,7.5,1.9,3.24,48,High
+RSU118159,First-year,Social Sciences,20,On campus,Yes,12,Weekly,12.8,7.2,4.2,3.35,65,Low
+RSU118172,Junior,Natural Sciences,20,On campus,Yes,15,Monthly,15.1,6.9,5.1,2.73,36,High
+RSU118188,Junior,Natural Sciences,20,Off campus,No,0,Never,17.2,9.4,3.3,3.56,48,High
+RSU118205,Junior,Engineering,21,On campus,Yes,27,Never,15.6,8.1,3.3,2.94,53,Moderate
+RSU118208,Sophomore,Natural Sciences,19,Off campus,No,0,Daily,16.7,7.6,2.8,3.4,43,Moderate
+RSU118209,Senior,Business,21,Off campus,Yes,12,Rarely,9.4,5.8,6.6,3.14,40,Low
+RSU118216,Senior,Health Sciences,22,On campus,No,0,Monthly,9.9,8.1,3.8,3.95,49,Moderate
+RSU118264,Sophomore,Natural Sciences,19,On campus,No,0,Rarely,11.2,6.2,6.8,2.92,50,Moderate
+RSU118269,Senior,Social Sciences,21,On campus,No,0,Rarely,10.7,6.0,6.4,3.04,35,Moderate
+RSU118273,Sophomore,Arts & Humanities,20,Off campus,No,0,Monthly,22.5,7.1,5.7,3.22,36,Very high
+RSU118278,Junior,Social Sciences,20,On campus,No,0,Weekly,19.4,7.5,2.1,3.67,44,Low
+RSU118279,First-year,Engineering,18,On campus,No,0,Weekly,14.4,7.7,2.8,2.82,53,Moderate
+RSU118282,First-year,Health Sciences,18,On campus,No,0,Weekly,19.9,7.0,5.2,3.56,53,Low
+RSU118289,Junior,Natural Sciences,21,On campus,Yes,7,Monthly,12.6,6.8,4.4,3.68,45,Low
+RSU118298,Senior,Arts & Humanities,23,Off campus,No,0,Weekly,16.4,7.0,5.3,2.73,37,Moderate
+RSU118312,Senior,Health Sciences,22,On campus,No,0,Monthly,12.9,6.8,2.4,3.81,59,Moderate
+RSU118318,Sophomore,Arts & Humanities,19,On campus,No,0,Daily,20.5,6.3,6.4,2.62,57,High
+RSU118342,First-year,Engineering,18,On campus,Yes,25,Rarely,11.4,6.3,4.4,2.18,48,Moderate
+RSU118357,First-year,Social Sciences,18,On campus,No,0,Rarely,11.7,7.1,6.5,2.49,45,Low
+RSU118397,Senior,Social Sciences,21,Off campus,Yes,16,Weekly,13.9,7.7,4.0,2.97,59,Low

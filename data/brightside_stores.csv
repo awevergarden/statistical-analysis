@@ -1,0 +1,25 @@
+store_id,city,state,region,format,opened_year,seats,sq_ft
+BSC-TX01,Austin,TX,South,Downtown,2014,53,1640
+BSC-TX02,Dallas,TX,South,Suburban,2019,34,2100
+BSC-TX03,Houston,TX,South,Campus,2014,61,1610
+BSC-TX04,San Antonio,TX,South,Drive-thru,2020,20,930
+BSC-CO01,Denver,CO,West,Downtown,2018,42,1380
+BSC-CO02,Boulder,CO,West,Suburban,2019,45,1450
+BSC-CO03,Colorado Springs,CO,West,Campus,2018,52,1990
+BSC-CO04,Fort Collins,CO,West,Drive-thru,2017,13,1060
+BSC-WA01,Seattle,WA,West,Downtown,2020,51,1840
+BSC-WA02,Spokane,WA,West,Suburban,2015,34,1870
+BSC-WA03,Tacoma,WA,West,Campus,2018,51,1860
+BSC-WA04,Bellevue,WA,West,Drive-thru,2018,13,900
+BSC-IL01,Chicago,IL,Midwest,Downtown,2019,47,1820
+BSC-IL02,Evanston,IL,Midwest,Suburban,2014,40,1890
+BSC-IL03,Naperville,IL,Midwest,Campus,2017,53,1640
+BSC-IL04,Oak Park,IL,Midwest,Drive-thru,2015,12,1260
+BSC-GA01,Atlanta,GA,South,Downtown,2021,49,2290
+BSC-GA02,Savannah,GA,South,Suburban,2020,42,1380
+BSC-GA03,Athens,GA,South,Campus,2020,61,1630
+BSC-GA04,Decatur,GA,South,Drive-thru,2014,21,750
+BSC-NC01,Charlotte,NC,South,Downtown,2014,42,1490
+BSC-NC02,Raleigh,NC,South,Suburban,2014,38,1670
+BSC-NC03,Durham,NC,South,Campus,2014,50,1310
+BSC-NC04,Chapel Hill,NC,South,Drive-thru,2021,21,960
